@@ -1,0 +1,1162 @@
+[
+  {
+    "id": 0,
+    "question": "Were Scott Derrickson and Ed Wood of the same nationality?",
+    "answer": "yes",
+    "type": "comparison",
+    "level": "hard",
+    "supporting_facts": [
+      [
+        "Scott Derrickson",
+        0
+      ],
+      [
+        "Ed Wood",
+        0
+      ]
+    ],
+    "gold_sentences": [
+      "Scott Derrickson (born July 16, 1966) is an American director, screenwriter and producer.",
+      "Edward Davis Wood Jr. (October 10, 1924 – December 10, 1978) was an American filmmaker, actor, writer, producer, and director."
+    ]
+  },
+  {
+    "id": 1,
+    "question": "What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?",
+    "answer": "Chief of Protocol",
+    "type": "bridge",
+    "level": "hard",
+    "supporting_facts": [
+      [
+        "Kiss and Tell (1945 film)",
+        0
+      ],
+      [
+        "Shirley Temple",
+        0
+      ],
+      [
+        "Shirley Temple",
+        1
+      ]
+    ],
+    "gold_sentences": [
+      "Kiss and Tell is a 1945 American comedy film starring then 17-year-old Shirley Temple as Corliss Archer.",
+      "Shirley Temple Black (April 23, 1928 – February 10, 2014) was an American actress, singer, dancer, businesswoman, and diplomat who was Hollywood's number one box-office draw as a child actress from 1935 to 1938.",
+      "As an adult, she was named United States ambassador to Ghana and to Czechoslovakia and also served as Chief of Protocol of the United States."
+    ]
+  },
+  {
+    "id": 2,
+    "question": "What science fantasy young adult series, told in first person, has a set of companion books narrating the stories of enslaved worlds and alien species?",
+    "answer": "Animorphs",
+    "type": "bridge",
+    "level": "hard",
+    "supporting_facts": [
+      [
+        "The Hork-Bajir Chronicles",
+        0
+      ],
+      [
+        "The Hork-Bajir Chronicles",
+        1
+      ],
+      [
+        "The Hork-Bajir Chronicles",
+        2
+      ],
+      [
+        "Animorphs",
+        0
+      ],
+      [
+        "Animorphs",
+        1
+      ]
+    ],
+    "gold_sentences": [
+      "The Hork-Bajir Chronicles is the second companion book to the \"Animorphs\" series, written by K. A. Applegate.",
+      "With respect to continuity within the series, it takes place before book #23, \"The Pretender\", although the events told in the story occur between the time of \"The Ellimist Chronicles\" and \"The Andalite Chronicles\".",
+      "The book is introduced by Tobias, who flies to the valley of the free Hork-Bajir, where Jara Hamee tells him the story of how the Yeerks enslaved the Hork-Bajir, and how Aldrea, an Andalite, and her companion, Dak Hamee, a Hork-Bajir, tried to save their world from the invasion.",
+      "Animorphs is a science fantasy series of young adult books written by Katherine Applegate and her husband Michael Grant, writing together under the name K. A. Applegate, and published by Scholastic.",
+      "It is told in first person, with all six main characters taking turns narrating the books through their own perspectives."
+    ]
+  },
+  {
+    "id": 3,
+    "question": "Are the Laleli Mosque and Esma Sultan Mansion located in the same neighborhood?",
+    "answer": "no",
+    "type": "comparison",
+    "level": "hard",
+    "supporting_facts": [
+      [
+        "Laleli Mosque",
+        0
+      ],
+      [
+        "Esma Sultan Mansion",
+        0
+      ]
+    ],
+    "gold_sentences": [
+      "The Laleli Mosque (Turkish: \"Laleli Camii, or Tulip Mosque\" ) is an 18th-century Ottoman imperial mosque located in Laleli, Fatih, Istanbul, Turkey.",
+      "The Esma Sultan Mansion (Turkish: \"Esma Sultan Yalısı\" ), a historical yalı (English: waterside mansion ) located at Bosphorus in Ortaköy neighborhood of Istanbul, Turkey and named after its original owner Esma Sultan, is used today as a cultural center after being redeveloped."
+    ]
+  },
+  {
+    "id": 4,
+    "question": "The director of the romantic comedy \"Big Stone Gap\" is based in what New York city?",
+    "answer": "Greenwich Village, New York City",
+    "type": "bridge",
+    "level": "hard",
+    "supporting_facts": [
+      [
+        "Big Stone Gap (film)",
+        0
+      ],
+      [
+        "Adriana Trigiani",
+        0
+      ]
+    ],
+    "gold_sentences": [
+      "Big Stone Gap is a 2014 American drama romantic comedy film written and directed by Adriana Trigiani and produced by Donna Gigliotti for Altar Identity Studios, a subsidiary of Media Society.",
+      "Adriana Trigiani is an Italian American best-selling author of sixteen books, television writer, film director, and entrepreneur based in Greenwich Village, New York City."
+    ]
+  },
+  {
+    "id": 5,
+    "question": "2014 S/S is the debut album of a South Korean boy group that was formed by who?",
+    "answer": "YG Entertainment",
+    "type": "bridge",
+    "level": "hard",
+    "supporting_facts": [
+      [
+        "2014 S/S",
+        0
+      ],
+      [
+        "Winner (band)",
+        0
+      ]
+    ],
+    "gold_sentences": [
+      "2014 S/S is the debut album of South Korean group WINNER.",
+      "Winner (Hangul: 위너), often stylized as WINNER, is a South Korean boy group formed in 2013 by YG Entertainment and debuted in 2014."
+    ]
+  },
+  {
+    "id": 6,
+    "question": "Who was known by his stage name Aladin and helped organizations improve their performance as a consultant?",
+    "answer": "Eenasul Fateh",
+    "type": "bridge",
+    "level": "hard",
+    "supporting_facts": [
+      [
+        "Eenasul Fateh",
+        0
+      ],
+      [
+        "Management consulting",
+        0
+      ]
+    ],
+    "gold_sentences": [
+      "Eenasul Fateh (Bengali: ঈনাসুল ফাতেহ ; born 3 April 1959), also known by his stage name Aladin, is a Bangladeshi-British cultural practitioner, magician, live artist and former international management consultant.",
+      "Management consulting is the practice of helping organizations to improve their performance, operating primarily through the analysis of existing organizational problems and the development of plans for improvement."
+    ]
+  },
+  {
+    "id": 7,
+    "question": "The arena where the Lewiston Maineiacs played their home games can seat how many people?",
+    "answer": "3,677 seated",
+    "type": "bridge",
+    "level": "hard",
+    "supporting_facts": [
+      [
+        "Lewiston Maineiacs",
+        1
+      ],
+      [
+        "Androscoggin Bank Colisée",
+        0
+      ]
+    ],
+    "gold_sentences": [
+      "The team played its home games at the Androscoggin Bank Colisée.",
+      "The Androscoggin Bank Colisée (formerly Central Maine Civic Center and Lewiston Colisee) is a 4,000 capacity (3,677 seated) multi-purpose arena, in Lewiston, Maine, that opened in 1958."
+    ]
+  },
+  {
+    "id": 8,
+    "question": "Who is older, Annie Morton or Terry Richardson?",
+    "answer": "Terry Richardson",
+    "type": "bridge",
+    "level": "hard",
+    "supporting_facts": [
+      [
+        "Annie Morton",
+        0
+      ],
+      [
+        "Annie Morton",
+        2
+      ],
+      [
+        "Terry Richardson",
+        0
+      ]
+    ],
+    "gold_sentences": [
+      "Annie Morton (born October 8, 1970) is an American model born in Pennsylvania.",
+      "She has been photographed by Helmut Newton; Peter Lindbergh; Annie Leibovitz; Richard Avedon; Juergen Teller; Paul Jasmin, Mary Ellen Mark and Terry Richardson, and modeled for Donna Karan, Givenchy, Guerlain, Chanel, \"Harper's Bazaar\", \"Sports Illustrated\" and Victoria's Secret.",
+      "Terrence \"Uncle Terry\" Richardson (born August 14, 1965) is an American fashion and portrait photographer who has shot advertising campaigns for Marc Jacobs, Aldo, Supreme, Sisley, Tom Ford, and Yves Saint Laurent among others."
+    ]
+  },
+  {
+    "id": 9,
+    "question": "Are Local H and For Against both from the United States?",
+    "answer": "yes",
+    "type": "comparison",
+    "level": "hard",
+    "supporting_facts": [
+      [
+        "Local H",
+        0
+      ],
+      [
+        "For Against",
+        0
+      ]
+    ],
+    "gold_sentences": [
+      "Local H is an American rock band originally formed by guitarist and vocalist Scott Lucas, bassist Matt Garcia, drummer Joe Daniels, and lead guitarist John Sparkman in Zion, Illinois in 1987.",
+      "For Against is a United States post-punk/dream pop band from Lincoln, Nebraska."
+    ]
+  },
+  {
+    "id": 10,
+    "question": "What is the name of the fight song of the university whose main campus is in Lawrence, Kansas and whose branch campuses are in the Kansas City metropolitan area?",
+    "answer": "Kansas Song",
+    "type": "bridge",
+    "level": "hard",
+    "supporting_facts": [
+      [
+        "Kansas Song",
+        0
+      ],
+      [
+        "University of Kansas",
+        1
+      ],
+      [
+        "University of Kansas",
+        2
+      ]
+    ],
+    "gold_sentences": [
+      "Kansas Song (We’re From Kansas) is a fight song of the University of Kansas.",
+      "The main campus in Lawrence, one of the largest college towns in Kansas, is on Mount Oread, the highest elevation in Lawrence.",
+      "Two branch campuses are in the Kansas City metropolitan area: the Edwards Campus in Overland Park, and the university's medical school and hospital in Kansas City."
+    ]
+  },
+  {
+    "id": 11,
+    "question": "What screenwriter with credits for \"Evolution\" co-wrote a film starring Nicolas Cage and Téa Leoni?",
+    "answer": "David Weissman",
+    "type": "bridge",
+    "level": "hard",
+    "supporting_facts": [
+      [
+        "David Weissman",
+        0
+      ],
+      [
+        "David Weissman",
+        1
+      ],
+      [
+        "The Family Man",
+        0
+      ]
+    ],
+    "gold_sentences": [
+      "David Weissman is a screenwriter and director.",
+      "His film credits include \"The Family Man\" (2000), \"Evolution\" (2001), and \"\"When in Rome\"\" (2010).",
+      "The Family Man is a 2000 American romantic comedy-drama film directed by Brett Ratner, written by David Diamond and David Weissman, and starring Nicolas Cage and Téa Leoni."
+    ]
+  },
+  {
+    "id": 12,
+    "question": "What year did Guns N Roses perform a promo for a movie starring Arnold Schwarzenegger as a former New York Police detective?",
+    "answer": "1999",
+    "type": "bridge",
+    "level": "hard",
+    "supporting_facts": [
+      [
+        "Oh My God (Guns N' Roses song)",
+        0
+      ],
+      [
+        "Oh My God (Guns N' Roses song)",
+        1
+      ],
+      [
+        "End of Days (film)",
+        1
+      ]
+    ],
+    "gold_sentences": [
+      "\"Oh My God\" is a song by Guns N' Roses released in 1999 on the soundtrack to the film \"End of Days\".",
+      "The song was sent out to radio stations in November 1999 as a promo for the soundtrack and the band.",
+      "The film follows former New York Police Department detective Jericho Cane (Schwarzenegger) after he saves a banker (Byrne) from an assassin, finds himself embroiled in a religious conflict, and must protect an innocent young woman (Tunney) who is chosen by evil forces to conceive the Antichrist with Satan."
+    ]
+  },
+  {
+    "id": 13,
+    "question": "Are Random House Tower and 888 7th Avenue both used for real estate?",
+    "answer": "no",
+    "type": "comparison",
+    "level": "hard",
+    "supporting_facts": [
+      [
+        "Random House Tower",
+        0
+      ],
+      [
+        "888 7th Avenue",
+        2
+      ]
+    ],
+    "gold_sentences": [
+      "The Random House Tower, also known as the Park Imperial Apartments, is a 52-story mixed-use tower in New York City, United States, that is used as the headquarters of book publisher Random House and a luxury apartment complex.",
+      "It currently carries the Vornado Realty Trust corporate headquarters."
+    ]
+  },
+  {
+    "id": 14,
+    "question": "The football manager who recruited David Beckham managed Manchester United during what timeframe?",
+    "answer": "from 1986 to 2013",
+    "type": "bridge",
+    "level": "hard",
+    "supporting_facts": [
+      [
+        "1995–96 Manchester United F.C. season",
+        2
+      ],
+      [
+        "1995–96 Manchester United F.C. season",
+        3
+      ],
+      [
+        "Alex Ferguson",
+        0
+      ]
+    ],
+    "gold_sentences": [
+      "Their triumph was made all the more remarkable by the fact that Alex Ferguson had sold experienced players Paul Ince, Mark Hughes and Andrei Kanchelskis before the start of the season, and not made any major signings.",
+      "Instead, he had drafted in young players like Nicky Butt, David Beckham, Paul Scholes and the Neville brothers, Gary and Phil.",
+      "Sir Alexander Chapman Ferguson, CBE (born 31 December 1941) is a Scottish former football manager and player who managed Manchester United from 1986 to 2013."
+    ]
+  },
+  {
+    "id": 15,
+    "question": "Brown State Fishing Lake is in a country that has a population of how many inhabitants ?",
+    "answer": "9,984",
+    "type": "bridge",
+    "level": "hard",
+    "supporting_facts": [
+      [
+        "Brown State Fishing Lake",
+        0
+      ],
+      [
+        "Brown County, Kansas",
+        1
+      ]
+    ],
+    "gold_sentences": [
+      "Brown State Fishing Lake (sometimes also known as Brown State Fishing Lake And Wildlife Area) is a protected area in Brown County, Kansas in the United States.",
+      "As of the 2010 census, the county population was 9,984."
+    ]
+  },
+  {
+    "id": 16,
+    "question": "The Vermont Catamounts men's soccer team currently competes in a conference that was formerly known as what from 1988 to 1996?",
+    "answer": "the North Atlantic Conference",
+    "type": "bridge",
+    "level": "hard",
+    "supporting_facts": [
+      [
+        "Vermont Catamounts men's soccer",
+        0
+      ],
+      [
+        "Vermont Catamounts men's soccer",
+        1
+      ],
+      [
+        "America East Conference",
+        1
+      ]
+    ],
+    "gold_sentences": [
+      "The Vermont Catamounts men's soccer team represents the University of Vermont in all NCAA Division I men's college soccer competitions.",
+      "The team competes in the America East Conference.",
+      "The conference was known as the Eastern College Athletic Conference-North from 1979 to 1988 and the North Atlantic Conference from 1988 to 1996."
+    ]
+  },
+  {
+    "id": 17,
+    "question": "Are Giuseppe Verdi and Ambroise Thomas both Opera composers ?",
+    "answer": "yes",
+    "type": "comparison",
+    "level": "hard",
+    "supporting_facts": [
+      [
+        "Giuseppe Verdi",
+        0
+      ],
+      [
+        "Ambroise Thomas",
+        0
+      ]
+    ],
+    "gold_sentences": [
+      "Giuseppe Fortunino Francesco Verdi (] ; 9 or 10 October 1813 – 27 January 1901) was an Italian opera composer.",
+      "Charles Louis Ambroise Thomas (5 August 1811 – 12 February 1896) was a French composer, best known for his operas \"Mignon\" (1866) and \"Hamlet\" (1868, after Shakespeare) and as Director of the Conservatoire de Paris from 1871 till his death."
+    ]
+  },
+  {
+    "id": 18,
+    "question": "Roger O. Egeberg was Assistant Secretary for Health and Scientific Affairs during the administration of a president that served during what years?",
+    "answer": "1969 until 1974",
+    "type": "bridge",
+    "level": "hard",
+    "supporting_facts": [
+      [
+        "Roger O. Egeberg",
+        2
+      ],
+      [
+        "Richard Nixon",
+        0
+      ]
+    ],
+    "gold_sentences": [
+      "His other roles included Assistant Secretary for Health and Scientific Affairs in the Department of Health, Education, and Welfare (now the United States Department of Health and Human Services) during the Nixon administration and Dean of the University of Southern California's medical school.",
+      "Richard Milhous Nixon (January 9, 1913 – April 22, 1994) was the 37th President of the United States from 1969 until 1974, when he resigned from office, the only U.S. president to do so."
+    ]
+  },
+  {
+    "id": 19,
+    "question": "Which writer was from England, Henry Roth or Robert Erskine Childers?",
+    "answer": "Robert Erskine Childers DSC",
+    "type": "comparison",
+    "level": "hard",
+    "supporting_facts": [
+      [
+        "Henry Roth",
+        0
+      ],
+      [
+        "Robert Erskine Childers",
+        0
+      ]
+    ],
+    "gold_sentences": [
+      "Henry Roth (February 8, 1906 – October 13, 1995) was an American novelist and short story writer.",
+      "Robert Erskine Childers DSC (25 June 1870 – 24 November 1922), universally known as Erskine Childers, was a British writer, whose works included the influential novel \"The Riddle of the Sands\", and a Fenian revolutionary who smuggled guns to Ireland in his sailing yacht \"Asgard\"."
+    ]
+  },
+  {
+    "id": 20,
+    "question": "Which other Mexican Formula One race car driver has held the podium besides the Force India driver born in 1990?",
+    "answer": "Pedro Rodríguez",
+    "type": "bridge",
+    "level": "hard",
+    "supporting_facts": [
+      [
+        "Formula One drivers from Mexico",
+        1
+      ],
+      [
+        "Formula One drivers from Mexico",
+        2
+      ],
+      [
+        "Sergio Pérez",
+        0
+      ]
+    ],
+    "gold_sentences": [
+      "Pedro Rodríguez is the most successful Mexican driver being the only one to have won a grand prix.",
+      "Sergio Pérez, the only other Mexican to finish on the podium, currently races with Sahara Force India F1 Team .",
+      "Sergio Pérez Mendoza ( ; born 26 January 1990) also known as \"Checo\" Pérez, is a Mexican racing driver, currently driving for Force India."
+    ]
+  },
+  {
+    "id": 21,
+    "question": "This singer of A Rather Blustery Day also voiced what hedgehog?",
+    "answer": "Sonic",
+    "type": "bridge",
+    "level": "hard",
+    "supporting_facts": [
+      [
+        "A Rather Blustery Day",
+        1
+      ],
+      [
+        "Jim Cummings",
+        1
+      ]
+    ],
+    "gold_sentences": [
+      "It was written by Robert & Richard Sherman and sung by Jim Cummings as \"Pooh\".",
+      "He is known for voicing the title character from \"Darkwing Duck\", Dr. Robotnik from \"Sonic the Hedgehog\", and Pete."
+    ]
+  },
+  {
+    "id": 22,
+    "question": "Aside from the Apple Remote, what other device can control the program Apple Remote was originally designed to interact with?",
+    "answer": "keyboard function keys",
+    "type": "bridge",
+    "level": "hard",
+    "supporting_facts": [
+      [
+        "Apple Remote",
+        0
+      ],
+      [
+        "Apple Remote",
+        1
+      ],
+      [
+        "Front Row (software)",
+        0
+      ],
+      [
+        "Front Row (software)",
+        1
+      ]
+    ],
+    "gold_sentences": [
+      "The Apple Remote is a remote control device released in or after October 2005 by Apple Inc. for use with a number of its products which use infrared capabilities.",
+      "The device was originally designed to interact with the Front Row media program on the iSight iMac G5 and is compatible with some later desktop and portable Macintosh computers.",
+      "Front Row is a discontinued media center software application for Apple's Macintosh computers and Apple TV for navigating and viewing video, photos, podcasts, and music from a computer, optical disc, or the Internet through a 10-foot user interface (similar to Windows Media Center and Kodi).",
+      "The software relies on iTunes and iPhoto and is controlled by an Apple Remote or the keyboard function keys."
+    ]
+  },
+  {
+    "id": 23,
+    "question": "Which performance act has a higher instrument to person ratio, Badly Drawn Boy or Wolf Alice? ",
+    "answer": "Badly Drawn Boy",
+    "type": "comparison",
+    "level": "hard",
+    "supporting_facts": [
+      [
+        "Badly Drawn Boy",
+        0
+      ],
+      [
+        "Wolf Alice",
+        1
+      ]
+    ],
+    "gold_sentences": [
+      "Damon Michael Gough (born 2 October 1969, in Dunstable, Bedfordshire), known by the stage name Badly Drawn Boy, is an English indie singer-songwriter and multi-instrumentalist.",
+      "Its members since 2012 are Ellie Rowsell (vocals, guitar), Joff Oddie (guitars, vocals), Theo Ellis (bass), and Joel Amey (drums, vocals)."
+    ]
+  },
+  {
+    "id": 24,
+    "question": "What was the father of Kasper Schmeichel voted to be by the IFFHS in 1992?",
+    "answer": "World's Best Goalkeeper",
+    "type": "bridge",
+    "level": "hard",
+    "supporting_facts": [
+      [
+        "Kasper Schmeichel",
+        0
+      ],
+      [
+        "Kasper Schmeichel",
+        1
+      ],
+      [
+        "Peter Schmeichel",
+        0
+      ]
+    ],
+    "gold_sentences": [
+      "Kasper Peter Schmeichel (] ; born 5 November 1986) is a Danish professional footballer who plays as a goalkeeper for Premier League club Leicester City and the Denmark national team.",
+      "He is the son of former Manchester United and Danish international goalkeeper Peter Schmeichel.",
+      "Peter Bolesław Schmeichel MBE (] ; born 18 November 1963) is a Danish former professional footballer who played as a goalkeeper, and was voted the IFFHS World's Best Goalkeeper in 1992 and 1993."
+    ]
+  },
+  {
+    "id": 25,
+    "question": "Who was the writer of These Boots Are Made for Walkin' and who died in 2007?",
+    "answer": "Barton Lee Hazlewood",
+    "type": "bridge",
+    "level": "hard",
+    "supporting_facts": [
+      [
+        "These Boots Are Made for Walkin'",
+        0
+      ],
+      [
+        "Lee Hazlewood",
+        0
+      ]
+    ],
+    "gold_sentences": [
+      "\"These Boots Are Made for Walkin' is a hit song written by Lee Hazlewood and recorded by Nancy Sinatra.",
+      "Barton Lee Hazlewood (July 9, 1929 – August 4, 2007) was an American country and pop singer, songwriter, and record producer, most widely known for his work with guitarist Duane Eddy during the late 1950s and singer Nancy Sinatra in the 1960s."
+    ]
+  },
+  {
+    "id": 26,
+    "question": "The 2011–12 VCU Rams men's basketball team, led by third year head coach Shaka Smart, represented Virginia Commonwealth University which was founded in what year?",
+    "answer": "1838",
+    "type": "bridge",
+    "level": "hard",
+    "supporting_facts": [
+      [
+        "2011–12 VCU Rams men's basketball team",
+        2
+      ],
+      [
+        "Virginia Commonwealth University",
+        1
+      ]
+    ],
+    "gold_sentences": [
+      "Led by third-year head coach Shaka Smart, the Rams were coming off a season marked by a run to the Final Four.",
+      "VCU was founded in 1838 as the medical department of Hampden–Sydney College, becoming the Medical College of Virginia in 1854."
+    ]
+  },
+  {
+    "id": 27,
+    "question": "Are both Dictyosperma, and Huernia described as a genus?",
+    "answer": "yes",
+    "type": "comparison",
+    "level": "hard",
+    "supporting_facts": [
+      [
+        "Dictyosperma",
+        0
+      ],
+      [
+        "Huernia",
+        0
+      ]
+    ],
+    "gold_sentences": [
+      "Dictyosperma is a monotypic genus of flowering plant in the palm family found in the Mascarene Islands in the Indian Ocean (Mauritius, Réunion and Rodrigues).",
+      "The genus Huernia (family Apocynaceae, subfamily Asclepiadoideae) consists of stem succulents from Eastern and Southern Africa, first described as a genus in 1810."
+    ]
+  },
+  {
+    "id": 28,
+    "question": "Kaiser Ventures corporation was founded by an American industrialist who became known as the father of modern American shipbuilding?",
+    "answer": "Henry J. Kaiser",
+    "type": "bridge",
+    "level": "hard",
+    "supporting_facts": [
+      [
+        "Kaiser Ventures",
+        0
+      ],
+      [
+        "Kaiser Ventures",
+        1
+      ],
+      [
+        "Henry J. Kaiser",
+        0
+      ]
+    ],
+    "gold_sentences": [
+      "Kaiser Ventures (formerly Kaiser Steel) corporation, headquartered in Ontario, California.",
+      "It was founded by Henry J. Kaiser to provide steel plate for the Pacific Coast shipbuilding industry, which expanded during World War II, then shrank, then expanded again during the Korean War.",
+      "Henry John Kaiser (May 9, 1882 – August 24, 1967) was an American industrialist who became known as the father of modern American shipbuilding."
+    ]
+  },
+  {
+    "id": 29,
+    "question": "What is the name for the adventure in \"Tunnels and Trolls\", a game designed by Ken St. Andre?",
+    "answer": "Arena of Khazan",
+    "type": "bridge",
+    "level": "hard",
+    "supporting_facts": [
+      [
+        "Arena of Khazan",
+        0
+      ],
+      [
+        "Tunnels &amp; Trolls",
+        0
+      ]
+    ],
+    "gold_sentences": [
+      "Arena of Khazan is a 1979 role-playing game adventure for \"Tunnels & Trolls\" published by Flying Buffalo.",
+      "Tunnels & Trolls (abbreviated \"T&T\") is a fantasy role-playing game designed by Ken St. Andre and first published in 1975 by Flying Buffalo."
+    ]
+  },
+  {
+    "id": 30,
+    "question": "When was Poison's album \"Shut Up, Make Love\" released?",
+    "answer": "2000",
+    "type": "bridge",
+    "level": "hard",
+    "supporting_facts": [
+      [
+        "Shut Up, Make Love",
+        0
+      ],
+      [
+        "Poison (American band)",
+        0
+      ]
+    ],
+    "gold_sentences": [
+      "\"Shut Up, Make Love\" is a song by American rock band Poison; released in 2000, it was the first single presented to radio stations from their 2000 \"Crack a Smile...and More!",
+      "Poison is an American rock band that achieved great commercial success in the mid-1980s to the mid-1990s."
+    ]
+  },
+  {
+    "id": 31,
+    "question": "Hayden is a singer-songwriter from Canada, but where does Buck-Tick hail from?",
+    "answer": "Fujioka, Gunma",
+    "type": "comparison",
+    "level": "hard",
+    "supporting_facts": [
+      [
+        "Hayden (musician)",
+        0
+      ],
+      [
+        "Buck-Tick",
+        0
+      ]
+    ],
+    "gold_sentences": [
+      "Paul Hayden Desser (born February 12, 1971) who records as Hayden, is a Canadian singer-songwriter from Thornhill, Ontario.",
+      "Buck-Tick (stylized as BUCK-TICK) is a Japanese rock band, formed in Fujioka, Gunma in 1983."
+    ]
+  },
+  {
+    "id": 32,
+    "question": "Which  French ace pilot and adventurer fly L'Oiseau Blanc",
+    "answer": "Charles Eugène",
+    "type": "bridge",
+    "level": "hard",
+    "supporting_facts": [
+      [
+        "L'Oiseau Blanc",
+        1
+      ],
+      [
+        "Charles Nungesser",
+        0
+      ]
+    ],
+    "gold_sentences": [
+      "The aircraft was flown by French World War I aviation heroes, Charles Nungesser and François Coli.",
+      "Charles Eugène Jules Marie Nungesser, MC (15 March 1892 – presumably on or after 8 May 1927) was a French ace pilot and adventurer, best remembered as a rival of Charles Lindbergh."
+    ]
+  },
+  {
+    "id": 33,
+    "question": "Are Freakonomics and In the Realm of the Hackers both American documentaries?",
+    "answer": "no",
+    "type": "comparison",
+    "level": "hard",
+    "supporting_facts": [
+      [
+        "Freakonomics (film)",
+        0
+      ],
+      [
+        "In the Realm of the Hackers",
+        0
+      ]
+    ],
+    "gold_sentences": [
+      "Freakonomics: The Movie is a 2010 American documentary film based on the 2005 book \"Freakonomics: A Rogue Economist Explores the Hidden Side of Everything\" by economist Steven D. Levitt and writer Stephen J. Dubner.",
+      "In The Realm of the Hackers is a 2003 Australian documentary directed by Kevin Anderson about the prominent hacker community, centered in Melbourne, Australia in the late 1980s until early 1990."
+    ]
+  },
+  {
+    "id": 34,
+    "question": "Which band, Letters to Cleo or Screaming Trees, had more members?",
+    "answer": "Letters to Cleo",
+    "type": "comparison",
+    "level": "hard",
+    "supporting_facts": [
+      [
+        "Letters to Cleo",
+        0
+      ],
+      [
+        "Letters to Cleo",
+        1
+      ],
+      [
+        "Screaming Trees",
+        0
+      ],
+      [
+        "Screaming Trees",
+        1
+      ]
+    ],
+    "gold_sentences": [
+      "Letters to Cleo are an alternative rock band from Boston, Massachusetts, best known for the 1994 single, \"Here & Now\", from their full-length debut album, \"Aurora Gory Alice\".",
+      "The band's members are Kay Hanley, Greg McKenna, Michael Eisenstein, Stacy Jones, Scott Riebling, and later, Tom Polce.",
+      "Screaming Trees was an American rock band formed in Ellensburg, Washington in 1985 by vocalist Mark Lanegan, guitarist Gary Lee Conner, bass player Van Conner and drummer Mark Pickerel.",
+      "Pickerel had been replaced by Barrett Martin by the time the band reached its most successful period."
+    ]
+  },
+  {
+    "id": 35,
+    "question": "Alexander Kerensky was defeated and destroyed by the Bolsheviks in the course of a civil war that ended when ?",
+    "answer": "October 1922",
+    "type": "bridge",
+    "level": "hard",
+    "supporting_facts": [
+      [
+        "Socialist Revolutionary Party",
+        5
+      ],
+      [
+        "Russian Civil War",
+        0
+      ]
+    ],
+    "gold_sentences": [
+      "The anti-Bolshevik faction of this party, known as the Right SRs, which remained loyal to the Provisional Government leader Alexander Kerensky was defeated and destroyed by the Bolsheviks in the course of the Russian Civil War and subsequent persecution.",
+      "The Russian Civil War (Russian: Гражда́нская война́ в Росси́и , \"Grazhdanskaya voyna v Rossiyi\" ; November 1917 – October 1922) was a multi-party war in the former Russian Empire immediately after the Russian Revolutions of 1917, as many factions vied to determine Russia's political future."
+    ]
+  },
+  {
+    "id": 36,
+    "question": "Seven Brief Lessons on Physics was written by an Italian physicist that has worked in France since what year?",
+    "answer": "2000",
+    "type": "bridge",
+    "level": "hard",
+    "supporting_facts": [
+      [
+        "Seven Brief Lessons on Physics",
+        0
+      ],
+      [
+        "Carlo Rovelli",
+        0
+      ]
+    ],
+    "gold_sentences": [
+      "Seven Brief Lessons on Physics (Italian: \"\" ) is a short book by the Italian physicist Carlo Rovelli.",
+      "Carlo Rovelli (born 3 May 1956) is an Italian theoretical physicist and writer who has worked in Italy, the United States and since 2000, in France."
+    ]
+  },
+  {
+    "id": 37,
+    "question": "The Livesey Hal War Memorial commemorates the fallen of which war, that had over 60 million casualties?",
+    "answer": "World War II",
+    "type": "bridge",
+    "level": "hard",
+    "supporting_facts": [
+      [
+        "Livesey Hall War Memorial",
+        0
+      ],
+      [
+        "World War II casualties",
+        1
+      ]
+    ],
+    "gold_sentences": [
+      "The Livesey Hall War Memorial commemorates the fallen of World War I and World War II who had been employed by the South Suburban Gas Company of London.",
+      "Over 60 million people were killed, which was about 3% of the 1940 world population (est. 2.3 billion)."
+    ]
+  },
+  {
+    "id": 38,
+    "question": "Are both Elko Regional Airport and Gerald R. Ford International Airport located in Michigan?",
+    "answer": "no",
+    "type": "comparison",
+    "level": "hard",
+    "supporting_facts": [
+      [
+        "Elko Regional Airport",
+        0
+      ],
+      [
+        "Gerald R. Ford International Airport",
+        0
+      ]
+    ],
+    "gold_sentences": [
+      "Elko Regional Airport (IATA: EKO, ICAO: KEKO, FAA LID: EKO) , formerly Elko Municipal Airport, is a mile west of downtown Elko, in Elko County, Nevada.",
+      "Gerald R. Ford International Airport (IATA: GRR, ICAO: KGRR, FAA LID: GRR) is a commercial airport in Cascade Township approximately 13 mi southeast of Grand Rapids, Michigan."
+    ]
+  },
+  {
+    "id": 39,
+    "question": "Ralph Hefferline was a psychology professor at a university that is located in what city?",
+    "answer": "New York City",
+    "type": "bridge",
+    "level": "hard",
+    "supporting_facts": [
+      [
+        "Ralph Hefferline",
+        0
+      ],
+      [
+        "Columbia University",
+        0
+      ]
+    ],
+    "gold_sentences": [
+      "Ralph Franklin Hefferline (15 February 1910 in Muncie, Indiana – 16 March 1974) was a psychology professor at Columbia University.",
+      "Columbia University (Columbia; officially Columbia University in the City of New York), established in 1754, is a private Ivy League research university in Upper Manhattan, New York City, often cited as one of the world's most prestigious universities."
+    ]
+  },
+  {
+    "id": 40,
+    "question": "Which dog's ancestors include Gordon and Irish Setters: the Manchester Terrier or the Scotch Collie?",
+    "answer": "Scotch Collie",
+    "type": "comparison",
+    "level": "hard",
+    "supporting_facts": [
+      [
+        "Manchester Terrier",
+        0
+      ],
+      [
+        "Scotch Collie",
+        0
+      ],
+      [
+        "Scotch Collie",
+        3
+      ]
+    ],
+    "gold_sentences": [
+      "The Manchester Terrier is a breed of dog of the smooth-haired terrier type.",
+      "The Scotch Collie is a landrace breed of dog which originated from the highland regions of Scotland.",
+      "Other ancestors include the Gordon and Irish Setters."
+    ]
+  },
+  {
+    "id": 41,
+    "question": "Where is the company that Sachin Warrier worked for as a software engineer headquartered? ",
+    "answer": "Mumbai",
+    "type": "bridge",
+    "level": "hard",
+    "supporting_facts": [
+      [
+        "Sachin Warrier",
+        3
+      ],
+      [
+        "Tata Consultancy Services",
+        0
+      ]
+    ],
+    "gold_sentences": [
+      "He was working as a software engineer in Tata Consultancy Services in Kochi.",
+      "Tata Consultancy Services Limited (TCS) is an Indian multinational information technology (IT) service, consulting and business solutions company Headquartered in Mumbai, Maharashtra."
+    ]
+  },
+  {
+    "id": 42,
+    "question": "A Japanese manga series based on a 16 year old high school student Ichitaka Seto, is written and illustrated by someone born in what year?",
+    "answer": "1962",
+    "type": "bridge",
+    "level": "hard",
+    "supporting_facts": [
+      [
+        "Masakazu Katsura",
+        0
+      ],
+      [
+        "I&quot;s",
+        1
+      ]
+    ],
+    "gold_sentences": [
+      "Masakazu Katsura (桂 正和 , Katsura Masakazu , born December 10, 1962) is a Japanese manga artist, known for several works of manga, including \"Wing-man\", \"Shadow Lady\", \"DNA²\", \"Video Girl Ai\", \"I\"s\", and \"Zetman\".",
+      "The story's main character is 16-year-old high school student Ichitaka Seto who is in love with his classmate Iori Yoshizuki, but too shy to tell her."
+    ]
+  },
+  {
+    "id": 43,
+    "question": "The battle in which Giuseppe Arimondi lost his life secured what for Ethiopia?",
+    "answer": "sovereignty",
+    "type": "bridge",
+    "level": "hard",
+    "supporting_facts": [
+      [
+        "Giuseppe Arimondi",
+        2
+      ],
+      [
+        "Battle of Adwa",
+        1
+      ]
+    ],
+    "gold_sentences": [
+      "After a long and successfull colonial service, he died in combat at Adwa, and was posthumously awarded the Gold Medal of Military Valor.",
+      "This climactic battle of the First Italo-Ethiopian War, was a decisive defeat for Italy and secured Ethiopian sovereignty."
+    ]
+  },
+  {
+    "id": 44,
+    "question": "Alfred Balk served as the secretary of the Committee on the Employment of Minority Groups in the News Media under which United States Vice President?",
+    "answer": "Nelson Rockefeller",
+    "type": "bridge",
+    "level": "hard",
+    "supporting_facts": [
+      [
+        "Alfred Balk",
+        0
+      ],
+      [
+        "Alfred Balk",
+        2
+      ],
+      [
+        "Nelson Rockefeller",
+        0
+      ]
+    ],
+    "gold_sentences": [
+      "Alfred Balk (July 24, 1930 – November 25, 2010) was an American reporter, nonfiction author and magazine editor who wrote groundbreaking articles about housing segregation, the Nation of Islam, the environment and Illinois politics.",
+      "During a career-long emphasis on media improvement, he served on the Twentieth Century Fund's task force that established a National News Council, consulted for several foundations, served as secretary of New York Governor Nelson Rockefeller's Committee on the Employment of Minority Groups in the News Media, and produced a film, \"That the People Shall Know: The Challenge of Journalism\", narrated by Walter Cronkite.",
+      "Nelson Aldrich Rockefeller (July 8, 1908 – January 26, 1979) was an American businessman and politician."
+    ]
+  },
+  {
+    "id": 45,
+    "question": "A medieval fortress in Dirleton, East Lothian, Scotland borders on the south side of what coastal area?",
+    "answer": "Yellowcraig",
+    "type": "bridge",
+    "level": "hard",
+    "supporting_facts": [
+      [
+        "Yellowcraigs",
+        0
+      ],
+      [
+        "Yellowcraigs",
+        1
+      ],
+      [
+        "Yellowcraigs",
+        2
+      ],
+      [
+        "Dirleton Castle",
+        0
+      ]
+    ],
+    "gold_sentences": [
+      "Yellowcraig, less commonly known as Broad Sands Bay, is a coastal area of forest, beach and grassland in East Lothian, south-east Scotland.",
+      "Yellowcraig is partly within the Firth of Forth Site of Special Scientific Interest (SSSI).",
+      "It is bordered to the north by the Firth of Forth, to the south by the village of Dirleton and Dirleton Castle, to the east by the North Berwick West Links golf course, and to the west by the Archerfield Estate and Links golf courses.",
+      "Dirleton Castle is a medieval fortress in the village of Dirleton, East Lothian, Scotland."
+    ]
+  },
+  {
+    "id": 46,
+    "question": "Who is the writer of this song that was inspired by words on a tombstone and was the first track on the box set Back to Mono?",
+    "answer": "Phil Spector",
+    "type": "bridge",
+    "level": "hard",
+    "supporting_facts": [
+      [
+        "Back to Mono (1958–1969)",
+        0
+      ],
+      [
+        "Back to Mono (1958–1969)",
+        1
+      ],
+      [
+        "To Know Him Is to Love Him",
+        0
+      ]
+    ],
+    "gold_sentences": [
+      "Back to Mono (1958–1969) is a box set (4 compact discs or 5 vinyl LPs) compilation of the recorded work of record producer Phil Spector, through the 1960s, released in 1991 by ABKCO as #7118-2.",
+      "The first track, \"To Know Him Is to Love Him,\" released in 1958, features Spector performing as part of the group the Teddy Bears.",
+      "\"To Know Him Is to Love Him\" is a song written by Phil Spector, inspired by words on his father's tombstone, \"To Know Him Was To Love Him.\""
+    ]
+  },
+  {
+    "id": 47,
+    "question": "What type of forum did a former Soviet statesman initiate?",
+    "answer": "Organizations could come together to address global issues",
+    "type": "bridge",
+    "level": "hard",
+    "supporting_facts": [
+      [
+        "World Summit of Nobel Peace Laureates",
+        0
+      ],
+      [
+        "Mikhail Gorbachev",
+        0
+      ]
+    ],
+    "gold_sentences": [
+      "The World Summit of Nobel Peace Laureates was initiated by Mikhail Gorbachev in the 90s, as a forum in which the Nobel Peace Laureates and the Peace Laureate Organizations could come together to address global issues with a view to encourage and support peace and human well being in the world.",
+      "Mikhail Sergeyevich Gorbachev, ( ; Russian: Михаи́л Серге́евич Горбачёв ; ] ; born 2 March 1931) is a former Soviet statesman."
+    ]
+  },
+  {
+    "id": 48,
+    "question": "Are Ferocactus and Silene both types of plant?",
+    "answer": "yes",
+    "type": "comparison",
+    "level": "hard",
+    "supporting_facts": [
+      [
+        "Ferocactus",
+        0
+      ],
+      [
+        "Silene",
+        0
+      ]
+    ],
+    "gold_sentences": [
+      "Ferocactus is a genus of large barrel-shaped cacti, mostly with large spines and small flowers.",
+      "Silene is a genus of flowering plants in the family Caryophyllaceae."
+    ]
+  },
+  {
+    "id": 49,
+    "question": "Which British first-generation jet-powered medium bomber was used in the South West Pacific theatre of World War II?",
+    "answer": "English Electric Canberra",
+    "type": "bridge",
+    "level": "hard",
+    "supporting_facts": [
+      [
+        "No. 2 Squadron RAAF",
+        5
+      ],
+      [
+        "English Electric Canberra",
+        0
+      ]
+    ],
+    "gold_sentences": [
+      "It saw action as a bomber unit in the South West Pacific theatre of World War II and, equipped with English Electric Canberra jets, in the Malayan Emergency and the Vietnam War.",
+      "The English Electric Canberra is a British first-generation jet-powered medium bomber that was manufactured during the 1950s."
+    ]
+  }
+]

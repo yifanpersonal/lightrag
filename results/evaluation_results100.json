@@ -1,0 +1,6478 @@
+{
+  "summary": {
+    "naive": {
+      "avg_f1": 0.5811671807724439,
+      "avg_precision": 0.5770773279008573,
+      "avg_recall": 0.6526666666666666,
+      "avg_em": 0.48
+    },
+    "local": {
+      "avg_f1": 0.48254185222279844,
+      "avg_precision": 0.4829120879120879,
+      "avg_recall": 0.5449999999999999,
+      "avg_em": 0.38
+    },
+    "global": {
+      "avg_f1": 0.5170262832230891,
+      "avg_precision": 0.515497115012359,
+      "avg_recall": 0.5916666666666667,
+      "avg_em": 0.44
+    },
+    "hybrid": {
+      "avg_f1": 0.5473615767865878,
+      "avg_precision": 0.547883547008547,
+      "avg_recall": 0.6066666666666667,
+      "avg_em": 0.46
+    }
+  },
+  "details": {
+    "naive": {
+      "f1": [
+        1.0,
+        1.0,
+        0.8,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        0.8,
+        0.0,
+        0.8,
+        0.0,
+        1.0,
+        0.8,
+        0.16666666666666669,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.21052631578947367,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        0.4444444444444445,
+        0.0,
+        1.0,
+        1.0,
+        0.19999999999999998,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        0.6666666666666666,
+        0.4444444444444445,
+        0.21052631578947367,
+        1.0,
+        0.8,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        0.42857142857142855,
+        1.0,
+        0.0,
+        0.8,
+        1.0,
+        0.33333333333333337,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        0.15384615384615383,
+        0.0,
+        0.3076923076923077,
+        1.0,
+        0.7499999999999999,
+        0.0,
+        0.0,
+        0.0,
+        0.19999999999999998,
+        0.8,
+        0.0,
+        1.0
+      ],
+      "precision": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        0.6666666666666666,
+        0.09090909090909091,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.11764705882352941,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        0.2857142857142857,
+        0.0,
+        1.0,
+        1.0,
+        0.1111111111111111,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        0.5,
+        0.2857142857142857,
+        0.11764705882352941,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        0.2727272727272727,
+        1.0,
+        0.0,
+        0.6666666666666666,
+        1.0,
+        0.2,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        0.1,
+        0.0,
+        0.18181818181818182,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.1111111111111111,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "recall": [
+        1.0,
+        1.0,
+        0.6666666666666666,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        0.6666666666666666,
+        0.0,
+        0.6666666666666666,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.6666666666666666,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        0.3333333333333333,
+        0.0,
+        1.0,
+        1.0,
+        0.6,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.6666666666666666,
+        0.0,
+        1.0
+      ],
+      "em": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "details": [
+        {
+          "question": "Which magazine was started first Arthur's Magazine or First for Women?",
+          "ground_truth": "Arthur's Magazine",
+          "prediction": "Arthur's Magazine",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "The Oberoi family is part of a hotel company that has a head office in what city?",
+          "ground_truth": "Delhi",
+          "prediction": "Delhi",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "Musician and satirist Allie Goertz wrote a song about the \"The Simpsons\" character Milhouse, who Matt Groening named after who?",
+          "ground_truth": "President Richard Nixon",
+          "prediction": "Richard Nixon",
+          "metrics": {
+            "f1": 0.8,
+            "p": 1.0,
+            "r": 0.6666666666666666,
+            "em": 0
+          },
+          "mode": "naive"
+        },
+        {
+          "question": " What nationality was James Henry Miller's wife?",
+          "ground_truth": "American",
+          "prediction": "American",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "Cadmium Chloride is slightly soluble in this chemical, it is also called what?",
+          "ground_truth": "alcohol",
+          "prediction": "Water",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "Which tennis player won more Grand Slam titles, Henri Leconte or Jonathan Stark?",
+          "ground_truth": "Jonathan Stark",
+          "prediction": "No",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "Which genus of moth in the world's seventh-largest country contains only one species?",
+          "ground_truth": "Crambidae",
+          "prediction": "Indogrammodes",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "Who was once considered the best kick boxer in the world, however he has been involved in a number of controversies relating to his \"unsportsmanlike conducts\" in the sport and crimes of violence outside of the ring.",
+          "ground_truth": "Badr Hari",
+          "prediction": "Badr Hari",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "The Dutch-Belgian television series that \"House of Anubis\" was based on first aired in what year?",
+          "ground_truth": "2006",
+          "prediction": "2006",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "What is the length of the track where the 2013 Liqui Moly Bathurst 12 Hour was staged?",
+          "ground_truth": "6.213 km long",
+          "prediction": "6.213 km",
+          "metrics": {
+            "f1": 0.8,
+            "p": 1.0,
+            "r": 0.6666666666666666,
+            "em": 0
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "Fast Cars, Danger, Fire and Knives includes guest appearances from which hip hop record executive?",
+          "ground_truth": "Jaime Meline",
+          "prediction": "Dre",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "Gunmen from Laredo starred which narrator of \"Frontier\"?",
+          "ground_truth": "Walter Darwin Coy",
+          "prediction": "Walter Coy",
+          "metrics": {
+            "f1": 0.8,
+            "p": 1.0,
+            "r": 0.6666666666666666,
+            "em": 0
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "Where did the form of music played by Die Rhöner Säuwäntzt originate?",
+          "ground_truth": "United States",
+          "prediction": "Germany",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "In which American football game was Malcolm Smith named Most Valuable player?",
+          "ground_truth": "Super Bowl XLVIII",
+          "prediction": "Super Bowl XLVIII",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "What U.S Highway gives access to Zilpo Road, and is also known as Midland Trail?",
+          "ground_truth": "US 60",
+          "prediction": "U.S Highway 60",
+          "metrics": {
+            "f1": 0.8,
+            "p": 0.6666666666666666,
+            "r": 1.0,
+            "em": 0
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "The 1988 American comedy film, The Great Outdoors, starred a four-time Academy Award nominee, who received a star on the Hollywood Walk of Fame in what year?",
+          "ground_truth": "2006",
+          "prediction": "Annette Bening received a star on the Hollywood Walk of Fame in 2006.",
+          "metrics": {
+            "f1": 0.16666666666666669,
+            "p": 0.09090909090909091,
+            "r": 1.0,
+            "em": 0
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "What are the names of the current members of  American heavy metal band who wrote the music for  Hurt Locker The Musical? ",
+          "ground_truth": "Hetfield and Ulrich, longtime lead guitarist Kirk Hammett, and bassist Robert Trujillo.",
+          "prediction": "Richard Hawley",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "Human Error\" is the season finale of the third season of a tv show that aired on what network?",
+          "ground_truth": "Fox",
+          "prediction": "Fox",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "Dua Lipa, an English singer, songwriter and model, the album spawned the number-one single \"New Rules\" is a song by English singer Dua Lipa from her eponymous debut studio album, released in what year?",
+          "ground_truth": "2017",
+          "prediction": "2017",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "American politician Joe Heck ran unsuccessfully against Democrat Catherine Cortez Masto, a woman who previously served as the 32nd Attorney General of where?",
+          "ground_truth": "Nevada",
+          "prediction": "Nevada",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "Which state does the drug stores, of which the CEO is Warren Bryant, are located?",
+          "ground_truth": "Hawaii",
+          "prediction": "Hawaii",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "Which  American politician did Donahue replaced ",
+          "ground_truth": "Kelli Ward",
+          "prediction": "Kelli Ward",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "Which band was founded first, Hole, the rock band that Courtney Love was a frontwoman of, or The Wolfhounds?",
+          "ground_truth": "The Wolfhounds",
+          "prediction": "The Wolfhounds",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "How old is the female main protagonist of Catching Fire?",
+          "ground_truth": "16-year-old",
+          "prediction": "The female main protagonist of Catching Fire is 16 years old.",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "Chang Ucchin was born in korea during a time that ended with the conclusion of what? ",
+          "ground_truth": "World War II",
+          "prediction": "[reference_id]: Korea under Japanese rule",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "Who is the director of the 2003 film which has scenes in it filmed at the Quality Cafe in Los Angeles?",
+          "ground_truth": "Todd Phillips",
+          "prediction": "Old School",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "New Faces of 1952 is a musical revue with songs and comedy skits, it helped jump start the career of which young performer, and American actress?",
+          "ground_truth": "Carol Lawrence",
+          "prediction": "New Faces of 1952 helped jump start the career of performers such as Eartha Kitt and Carol Lawrence.",
+          "metrics": {
+            "f1": 0.21052631578947367,
+            "p": 0.11764705882352941,
+            "r": 1.0,
+            "em": 0
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "Were Pavel Urysohn and Leonid Levin known for the same type of work?",
+          "ground_truth": "no",
+          "prediction": "No",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "Are both The New Pornographers and Kings of Leon American rock bands?",
+          "ground_truth": "no",
+          "prediction": "no",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "750 7th Avenue and 101 Park Avenue, are located in which city?",
+          "ground_truth": "New York City",
+          "prediction": "New York City",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "Which actress played the part of fictitious character Kimberly Ann Hart, in the franchise built around a live action superhero television series taking much of its footage from the Japanese tokusatsu 'Super Sentai'?",
+          "ground_truth": "Amy Jo Johnson",
+          "prediction": "Amy Jo Johnson",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "Who was born first, Pablo Trapero or Aleksander Ford?",
+          "ground_truth": "Aleksander Ford",
+          "prediction": "Aleksander Ford",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "Are Jane and First for Women both women's magazines?",
+          "ground_truth": "yes",
+          "prediction": "yes",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "What profession does Nicholas Ray and Elia Kazan have in common?",
+          "ground_truth": "director",
+          "prediction": "Nicholas Ray and Elia Kazan both have the profession of being American film directors.",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "Where is the company that purchased Aixam based in?",
+          "ground_truth": "Roseau, Minnesota, USA",
+          "prediction": "Topps, Inc., which purchased Aixam, is based in the United States.",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "Which documentary is about Finnish rock groups, Adam Clayton Powell or The Saimaa Gesture?",
+          "ground_truth": "The Saimaa Gesture",
+          "prediction": "The Saimaa Gesture",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "Who was inducted into the Rock and Roll Hall of Fame, David Lee Roth or Cia Berg?",
+          "ground_truth": "David Lee Roth",
+          "prediction": "David Lee Roth",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "Zimbabwe's Guwe Secondary School has a sister school in what New York cunty?",
+          "ground_truth": "Nassau County",
+          "prediction": "Carle Place, New York",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "The Royal Commission into Drug Trafficking (1977–1979) or Woodward Royal Commission was a royal commission initiated by the New South Wales Government to investigate drug trafficking in New South Wales, Australia, especially links between the New South Wales Police and Mafia, The Honoured Society, is a Calabrian 'Ndrangheta criminal confederation, started in Melbourne and currently active in all of which country?  ",
+          "ground_truth": "Australia",
+          "prediction": "Australia",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "The 337th Flight Test Squadron (337 FLTS) was most recently part of the 46th Test Wing and based at McClellan Air Force Base, a former United States Air Force base located in the North Highlands area of Sacramento County, in which US state?",
+          "ground_truth": "California",
+          "prediction": "California",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "The axial turbojet Pirna 014 was designed by engineers from this German aircraft and aircraft engine manufacturer based in which city?",
+          "ground_truth": "Dessau",
+          "prediction": "Pirna 014 was designed by former Junkers engineers who were repatriated to East Germany in 1954 after being held in custody in the Soviet Union following World War II.\n\nCity: East Germany (or the GDR)",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "Which faith is designated to the University of Providence, private university accredited by the NW association of Schools and Colleges and located in a third largest city in Montana after being passed by Missoula? ",
+          "ground_truth": "Roman Catholic",
+          "prediction": "Roman Catholic",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "Pauline Henry was known as the vocalist of a very popular cover song. Which album was this song from?",
+          "ground_truth": "The Joshua Tree",
+          "prediction": "The Chimes (Scottish band)",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "Guitars for Wounded Warriors is an album that was recorded in the village in which New York county?",
+          "ground_truth": "Ulster County",
+          "prediction": "New Paltz",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "What American country music singer-songwriter, born in May of 1942, sang a duet with her ex-husband the same year that he released the song \"The Battle?\"",
+          "ground_truth": "Tammy Wynette",
+          "prediction": "Tammy Wynette",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "Who was born first, Francis Nethersole or Elizabeth Stuart?",
+          "ground_truth": "Sir Francis Nethersole",
+          "prediction": "Elizabeth Stuart",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "What does the Hacker-Pschorr Brewery have to limit in order to comply with German regulations?",
+          "ground_truth": "ingredients in beer",
+          "prediction": "The Hacker-Pschorr Brewery must comply with German regulations on overall length to meet specific standards set by German laws and regulations.",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "Don Barry Mason was the founder of the Psychedelic Shamanistic Institute (PSI), which other member that's Welsh, that died on 10 April 2016?",
+          "ground_truth": "Dennis Howard Marks",
+          "prediction": "Don Barry Mason",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "What male actor starred in The Messenger?",
+          "ground_truth": "Robert Sheehan",
+          "prediction": "Robert Sheehan",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "Are Gin and tonic and Paloma both cocktails based on tequila?",
+          "ground_truth": "no",
+          "prediction": "No",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "Who is older Glenn Hughes or Ross Lynch?",
+          "ground_truth": "Glenn Hughes",
+          "prediction": "Glenn Hughes is older than Ross Lynch.",
+          "metrics": {
+            "f1": 0.4444444444444445,
+            "p": 0.2857142857142857,
+            "r": 1.0,
+            "em": 0
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "In what year was the creator of the current arrangement of the \"Simpson's Theme\" born?",
+          "ground_truth": "March 28, 1941",
+          "prediction": "1956",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "The Southern Railway runs from Vienna to Graz and the border with Slovenia at Spielfeld via the first mountain railway built in Europe to use what kind of track?",
+          "ground_truth": "standard gauge track",
+          "prediction": "standard gauge track",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "In what show did Cynthia Nixon receive the 2004 Primetime Emmy Award for Outstanding Supporting Actress in a Comedy Series and a Screen Actors Guild Award for her performance?",
+          "ground_truth": "Sex and the City",
+          "prediction": "Sex and the City",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "Lee Jun-fan played what character in \"The Green Hornet\" television series?",
+          "ground_truth": "Kato",
+          "prediction": "Bruce Lee played Kato in \"The Green Hornet\" television series.",
+          "metrics": {
+            "f1": 0.19999999999999998,
+            "p": 0.1111111111111111,
+            "r": 1.0,
+            "em": 0
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "The 1895/96 Football League season was the eighth in Football League history with Everton, their Goodison Park home, is a football stadium located in Walton, Liverpool, in which country?",
+          "ground_truth": "England",
+          "prediction": "England",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "A Head Full of Dreams Tour is the seventh tour by Coldplay, and which had it's first show at a stadium that is known as Estadio Unico and is owned by who?",
+          "ground_truth": "Province of Buenos Aires",
+          "prediction": "Estadio Ciudad de La Plata",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "Roger Avary (born August 23, 1965) is a Canadian film and television producer, screenwriter and director in the American mass media industry, he wrote the screenplay for Beowulf, a 2007 British-American 3D motion capture epic fantasy film, directed by who?",
+          "ground_truth": "Robert Zemeckis",
+          "prediction": "Robert Zemeckis",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "The American Pre-Code comedy film featuring an American actress, dancer, and singer, widely known for performing in films and RKO's musical films, was released in what year?",
+          "ground_truth": "1932",
+          "prediction": "1932",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "An edited version of \"Just the Two of Us\" reached number two on the \"Billboard\" Hot 100 behind a song written and composed by Donna Weiss and Jackie DeShannon which spend how many weeks at No. 1 on the \"Billboard\" hot 100?",
+          "ground_truth": "nine",
+          "prediction": "nine weeks",
+          "metrics": {
+            "f1": 0.6666666666666666,
+            "p": 0.5,
+            "r": 1.0,
+            "em": 0
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "Which band has more members, Saint Motel or Curve?",
+          "ground_truth": "Saint Motel",
+          "prediction": "Saint Motel has more members than Curve.",
+          "metrics": {
+            "f1": 0.4444444444444445,
+            "p": 0.2857142857142857,
+            "r": 1.0,
+            "em": 0
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "\"Funnybot\" is the second episode of the fifteenth season of which American animated television series, created by Trey Parker and Matt Stone?  ",
+          "ground_truth": "South Park",
+          "prediction": "\"Funnybot\" is the second episode of the fifteenth season of \"South Park\", created by Trey Parker and Matt Stone.",
+          "metrics": {
+            "f1": 0.21052631578947367,
+            "p": 0.11764705882352941,
+            "r": 1.0,
+            "em": 0
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "Which private research university is located in Chestnut Hill, Massachusetts Boston College or Stanford University? ",
+          "ground_truth": "Boston College",
+          "prediction": "Boston College",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "What American stage, film, and television actor  who also appeared in a large number of musicals, played Samson in the 1949 film \"Samson and Delilah\".",
+          "ground_truth": "Victor John Mature",
+          "prediction": "Victor Mature",
+          "metrics": {
+            "f1": 0.8,
+            "p": 1.0,
+            "r": 0.6666666666666666,
+            "em": 0
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "Iqaluit Airport and Canadian North are based out of what country?",
+          "ground_truth": "Canada",
+          "prediction": "Canada",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "In what political party was the man who officially opened he Royal Spa Centre in 1972?",
+          "ground_truth": "Conservative",
+          "prediction": "The man who officially opened the Royal Spa Centre in 1972 was not a political party but an individual, Anthony Eden, who was once MP for Leamington and Warwick and Prime Minister of the UK.",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "Which Oscar-nominated film was written by the screenwriter who wrote a 1991 romantic drama based upon a screenplay by Sooni Taraporevala?",
+          "ground_truth": "Salaam Bombay",
+          "prediction": "\"Mississippi Masala\"",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "Are both Tim McIlrath and Spike Slawson American punk rock musicians?",
+          "ground_truth": "yes",
+          "prediction": "yes",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "The Golden Globe Award winner for best actor from \"Roseanne\" starred along what actress in Gigantic?",
+          "ground_truth": "Zooey Deschanel",
+          "prediction": "Max Gail",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "The expert mentor to the celebrities that perform on \"Splash!\" won the 2009 FINA World Championionship in the individual event at what age? ",
+          "ground_truth": "15",
+          "prediction": "15",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "Still Da Baddest is the fourth studio album by American rapper Trina, following the poor chart performance, \"I Got a Thang for You\" featuring which American singer/songwriter, record producer, business woman, and television personality, and was born in Oakland, California?",
+          "ground_truth": "Keyshia Cole",
+          "prediction": "Keyshia Cole",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "What profession does Am Rong and Alexandre Rockwell have in common?",
+          "ground_truth": "filmmaker",
+          "prediction": "No",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "El Nuevo Cojo and Golf Magazine are both special interest publications but which one is owned by Time Inc?",
+          "ground_truth": "Golf Magazine",
+          "prediction": "Golf Magazine",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "Who funds the bowling team that includes the school bus driver for Springfield Elementary School?",
+          "ground_truth": "Mr. Burns",
+          "prediction": "Mr. Burns",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "What city are George Washington University Hospital and MedStar Washington Hospital Center located in?",
+          "ground_truth": "Washington, D.C.",
+          "prediction": "Washington, D.C.",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "what is the connection between Peter O'Meara and Norman Dike?",
+          "ground_truth": "Band of Brothers",
+          "prediction": "Peter O'Meara portrayed Norman Dike in the HBO series \"Band of Brothers\".",
+          "metrics": {
+            "f1": 0.42857142857142855,
+            "p": 0.2727272727272727,
+            "r": 1.0,
+            "em": 0
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "What author has contributed to such works as \"New Statesmen\", \"The Nation\", and \"The Atlantic\", among others, while also being being associated with Dysteleology?",
+          "ground_truth": "Christopher Hitchens",
+          "prediction": "Christopher Hitchens",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "Who developed the prototype pacemaker used by the 34th President of the USA?",
+          "ground_truth": "R Adams Cowley",
+          "prediction": "David Eisenhower",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "Which publishing company has published Bizarre and a sister publication devoted to the anomalous phenomena popularised by Charles Fort?",
+          "ground_truth": "Dennis Publishing",
+          "prediction": "Dennis Publishing Ltd",
+          "metrics": {
+            "f1": 0.8,
+            "p": 0.6666666666666666,
+            "r": 1.0,
+            "em": 0
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "Who performed the lead single on the album Friends in Low Places, No Fences, that reached #1 on Billboard?",
+          "ground_truth": "Garth Brooks",
+          "prediction": "Garth Brooks",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "Hate to Feel is the tenth track on what Alice in Chains' album that peaked as number six on the Billboard 200?",
+          "ground_truth": "Dirt",
+          "prediction": "Dirt (Alice in Chains album)",
+          "metrics": {
+            "f1": 0.33333333333333337,
+            "p": 0.2,
+            "r": 1.0,
+            "em": 0
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "The lead singer and guitarist in the Portland, Oregon rock band consisting of John Gourley, Zach Carothers, Kyle O'Quin, Jason Sechrist and Eric Howk, goes by what alias?",
+          "ground_truth": "The Fantastic The",
+          "prediction": "The Fantastic The",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "What year was the winner of the 2016 Marrakesh ePrix born?",
+          "ground_truth": "1988",
+          "prediction": "1985",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "South Korean actor Kim Yool-ho starred in what 2016 movie directed by Yeon Sang-ho Yeon Sang-ho and starring actors Gong Yoo, Jung Yu-mi, and Ma Dong-seok?",
+          "ground_truth": "Train to Busan",
+          "prediction": "Train to Busan",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "According to the 2006 census what is the population of the city in which James Iroha Uchechukwu was born ?",
+          "ground_truth": "722,664",
+          "prediction": "722,664",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "What actor in the film D.C. Cab also had a role in the TV series Barney Miller?",
+          "ground_truth": "Max Gail",
+          "prediction": "Max Gail",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "Which industry do Richard Hawley and Chicago's Catherine belong to? ",
+          "ground_truth": "rock band",
+          "prediction": "Richard Hawley and Chicago's Catherine belong to the music industry.",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "Are Pam Veasey and Jon Jost both American?",
+          "ground_truth": "yes",
+          "prediction": "yes",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "Maurice Hines and his brother were famous for what?",
+          "ground_truth": "dancer Gregory Hines",
+          "prediction": "Maurice Hines and his brother were famous for being dancers.",
+          "metrics": {
+            "f1": 0.15384615384615383,
+            "p": 0.1,
+            "r": 0.3333333333333333,
+            "em": 0
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "Are the New Orleans Outfall Canals the same length as the Augusta Canal?",
+          "ground_truth": "yes",
+          "prediction": "No",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "In which stadium do the teams owned by Myra Kraft's husband play?",
+          "ground_truth": "Gillette Stadium",
+          "prediction": "New England Patriots and New England Revolution play in Gillette Stadium.",
+          "metrics": {
+            "f1": 0.3076923076923077,
+            "p": 0.18181818181818182,
+            "r": 1.0,
+            "em": 0
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "What southern California based band covered Blue Öyster Cult's Godzilla?",
+          "ground_truth": "Fu Manchu",
+          "prediction": "Fu Manchu",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "The Swedish-British entertainment studio executive and film executive producer, who was the Executive producer for a 2016 American action thriller film directed by Babak Najafi, currently serve?",
+          "ground_truth": "CEO of Lionsgate UK & Europe",
+          "prediction": "Lionsgate UK & Europe",
+          "metrics": {
+            "f1": 0.7499999999999999,
+            "p": 1.0,
+            "r": 0.6,
+            "em": 0
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "an Emmy Award winner and two-time Tony Award winner, was on the episode 15 of the third season of \"Chuck\". what is her name ?",
+          "ground_truth": "Swoosie Kurtz",
+          "prediction": "Patti LuPone",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "What is the current name of the Atlanta Mansion built for the daughter of the 41st Mayor of Atlanta, Georgia?",
+          "ground_truth": "Lullwater Estate",
+          "prediction": "Rainbow Terrace",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "Who invented the type of script used in autographs?",
+          "ground_truth": "the Sumerians",
+          "prediction": "An autograph in Assyriology is the hand-copy of a cuneiform clay-tablet. Producing an autograph is often the first step of a tablet's archaeological interpretation and the autograph is frequently the authoritative form that is published as source material.",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "Approximately what percentage of the global population is made up of the ethnic group Princess Fragrant was produced to improve relations with?",
+          "ground_truth": "17%",
+          "prediction": "The Han Chinese make up about 17% of the global population.",
+          "metrics": {
+            "f1": 0.19999999999999998,
+            "p": 0.1111111111111111,
+            "r": 1.0,
+            "em": 0
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "The Boren-McCurdy proposals were partially brought about by which Oklahoma politician in 1992?",
+          "ground_truth": "David Lyle Boren",
+          "prediction": "David Boren",
+          "metrics": {
+            "f1": 0.8,
+            "p": 1.0,
+            "r": 0.6666666666666666,
+            "em": 0
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "The Thoen Stone is on display at a museum in what county?",
+          "ground_truth": "Lawrence County",
+          "prediction": "Deadwood, South Dakota",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "naive"
+        },
+        {
+          "question": "Is Children's National Medical Center or MedStar Washington Hospital Center the largest private hospital in Washington, D.C.?",
+          "ground_truth": "MedStar Washington Hospital Center",
+          "prediction": "MedStar Washington Hospital Center",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "naive"
+        }
+      ]
+    },
+    "local": {
+      "f1": [
+        0.0,
+        0.0,
+        0.8,
+        0.2857142857142857,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        0.8,
+        0.0,
+        0.8,
+        0.0,
+        1.0,
+        0.8,
+        0.0,
+        0.0,
+        0.6666666666666666,
+        1.0,
+        1.0,
+        0.0,
+        0.5714285714285715,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        0.4,
+        1.0,
+        1.0,
+        0.125,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.8,
+        0.35294117647058826,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        0.8,
+        1.0,
+        0.18181818181818182,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.17391304347826084,
+        1.0,
+        0.8,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        0.14285714285714288,
+        0.13333333333333333,
+        1.0,
+        1.0,
+        0.6666666666666666,
+        0.0,
+        0.0,
+        1.0,
+        0.15384615384615383,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.8,
+        0.0,
+        1.0
+      ],
+      "precision": [
+        0.0,
+        0.0,
+        1.0,
+        0.16666666666666666,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        0.6666666666666666,
+        0.0,
+        0.0,
+        0.5,
+        1.0,
+        1.0,
+        0.0,
+        0.4,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        0.3333333333333333,
+        1.0,
+        1.0,
+        0.06666666666666667,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.21428571428571427,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        0.1,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.09523809523809523,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        0.07692307692307693,
+        0.07142857142857142,
+        1.0,
+        1.0,
+        0.5,
+        0.0,
+        0.0,
+        1.0,
+        0.1,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "recall": [
+        0.0,
+        0.0,
+        0.6666666666666666,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        0.6666666666666666,
+        0.0,
+        0.6666666666666666,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        0.5,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.6666666666666666,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        0.6666666666666666,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        0.6666666666666666,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.3333333333333333,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.6666666666666666,
+        0.0,
+        1.0
+      ],
+      "em": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "details": [
+        {
+          "question": "Which magazine was started first Arthur's Magazine or First for Women?",
+          "ground_truth": "Arthur's Magazine",
+          "prediction": "First for Women",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "local"
+        },
+        {
+          "question": "The Oberoi family is part of a hotel company that has a head office in what city?",
+          "ground_truth": "Delhi",
+          "prediction": "New York City",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "local"
+        },
+        {
+          "question": "Musician and satirist Allie Goertz wrote a song about the \"The Simpsons\" character Milhouse, who Matt Groening named after who?",
+          "ground_truth": "President Richard Nixon",
+          "prediction": "Richard Nixon",
+          "metrics": {
+            "f1": 0.8,
+            "p": 1.0,
+            "r": 0.6666666666666666,
+            "em": 0
+          },
+          "mode": "local"
+        },
+        {
+          "question": " What nationality was James Henry Miller's wife?",
+          "ground_truth": "American",
+          "prediction": "June Miller was of American nationality.",
+          "metrics": {
+            "f1": 0.2857142857142857,
+            "p": 0.16666666666666666,
+            "r": 1.0,
+            "em": 0
+          },
+          "mode": "local"
+        },
+        {
+          "question": "Cadmium Chloride is slightly soluble in this chemical, it is also called what?",
+          "ground_truth": "alcohol",
+          "prediction": "Water",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "local"
+        },
+        {
+          "question": "Which tennis player won more Grand Slam titles, Henri Leconte or Jonathan Stark?",
+          "ground_truth": "Jonathan Stark",
+          "prediction": "Jonathan Stark",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "local"
+        },
+        {
+          "question": "Which genus of moth in the world's seventh-largest country contains only one species?",
+          "ground_truth": "Crambidae",
+          "prediction": "Nepita",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "local"
+        },
+        {
+          "question": "Who was once considered the best kick boxer in the world, however he has been involved in a number of controversies relating to his \"unsportsmanlike conducts\" in the sport and crimes of violence outside of the ring.",
+          "ground_truth": "Badr Hari",
+          "prediction": "Badr Hari",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "local"
+        },
+        {
+          "question": "The Dutch-Belgian television series that \"House of Anubis\" was based on first aired in what year?",
+          "ground_truth": "2006",
+          "prediction": "2011",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "local"
+        },
+        {
+          "question": "What is the length of the track where the 2013 Liqui Moly Bathurst 12 Hour was staged?",
+          "ground_truth": "6.213 km long",
+          "prediction": "6.213 km",
+          "metrics": {
+            "f1": 0.8,
+            "p": 1.0,
+            "r": 0.6666666666666666,
+            "em": 0
+          },
+          "mode": "local"
+        },
+        {
+          "question": "Fast Cars, Danger, Fire and Knives includes guest appearances from which hip hop record executive?",
+          "ground_truth": "Jaime Meline",
+          "prediction": "El-P",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "local"
+        },
+        {
+          "question": "Gunmen from Laredo starred which narrator of \"Frontier\"?",
+          "ground_truth": "Walter Darwin Coy",
+          "prediction": "Walter Coy",
+          "metrics": {
+            "f1": 0.8,
+            "p": 1.0,
+            "r": 0.6666666666666666,
+            "em": 0
+          },
+          "mode": "local"
+        },
+        {
+          "question": "Where did the form of music played by Die Rhöner Säuwäntzt originate?",
+          "ground_truth": "United States",
+          "prediction": "Eichenzell-Lütter in Hessen, Germany",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "local"
+        },
+        {
+          "question": "In which American football game was Malcolm Smith named Most Valuable player?",
+          "ground_truth": "Super Bowl XLVIII",
+          "prediction": "Super Bowl XLVIII",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "local"
+        },
+        {
+          "question": "What U.S Highway gives access to Zilpo Road, and is also known as Midland Trail?",
+          "ground_truth": "US 60",
+          "prediction": "US Highway 60",
+          "metrics": {
+            "f1": 0.8,
+            "p": 0.6666666666666666,
+            "r": 1.0,
+            "em": 0
+          },
+          "mode": "local"
+        },
+        {
+          "question": "The 1988 American comedy film, The Great Outdoors, starred a four-time Academy Award nominee, who received a star on the Hollywood Walk of Fame in what year?",
+          "ground_truth": "2006",
+          "prediction": "1988",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "local"
+        },
+        {
+          "question": "What are the names of the current members of  American heavy metal band who wrote the music for  Hurt Locker The Musical? ",
+          "ground_truth": "Hetfield and Ulrich, longtime lead guitarist Kirk Hammett, and bassist Robert Trujillo.",
+          "prediction": "Machine Head",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "local"
+        },
+        {
+          "question": "Human Error\" is the season finale of the third season of a tv show that aired on what network?",
+          "ground_truth": "Fox",
+          "prediction": "Fox network",
+          "metrics": {
+            "f1": 0.6666666666666666,
+            "p": 0.5,
+            "r": 1.0,
+            "em": 0
+          },
+          "mode": "local"
+        },
+        {
+          "question": "Dua Lipa, an English singer, songwriter and model, the album spawned the number-one single \"New Rules\" is a song by English singer Dua Lipa from her eponymous debut studio album, released in what year?",
+          "ground_truth": "2017",
+          "prediction": "2017",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "local"
+        },
+        {
+          "question": "American politician Joe Heck ran unsuccessfully against Democrat Catherine Cortez Masto, a woman who previously served as the 32nd Attorney General of where?",
+          "ground_truth": "Nevada",
+          "prediction": "Nevada",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "local"
+        },
+        {
+          "question": "Which state does the drug stores, of which the CEO is Warren Bryant, are located?",
+          "ground_truth": "Hawaii",
+          "prediction": "Mississippi",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "local"
+        },
+        {
+          "question": "Which  American politician did Donahue replaced ",
+          "ground_truth": "Kelli Ward",
+          "prediction": "Sue Donahue replaced Kelli Ward.",
+          "metrics": {
+            "f1": 0.5714285714285715,
+            "p": 0.4,
+            "r": 1.0,
+            "em": 0
+          },
+          "mode": "local"
+        },
+        {
+          "question": "Which band was founded first, Hole, the rock band that Courtney Love was a frontwoman of, or The Wolfhounds?",
+          "ground_truth": "The Wolfhounds",
+          "prediction": "The Wolfhounds",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "local"
+        },
+        {
+          "question": "How old is the female main protagonist of Catching Fire?",
+          "ground_truth": "16-year-old",
+          "prediction": "16-year-old",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "local"
+        },
+        {
+          "question": "Chang Ucchin was born in korea during a time that ended with the conclusion of what? ",
+          "ground_truth": "World War II",
+          "prediction": "The May 16 coup",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "local"
+        },
+        {
+          "question": "Who is the director of the 2003 film which has scenes in it filmed at the Quality Cafe in Los Angeles?",
+          "ground_truth": "Todd Phillips",
+          "prediction": "Nicholas Ray",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "local"
+        },
+        {
+          "question": "New Faces of 1952 is a musical revue with songs and comedy skits, it helped jump start the career of which young performer, and American actress?",
+          "ground_truth": "Carol Lawrence",
+          "prediction": "New Faces of 1952 helped jump start the career of Eartha Kitt and American actress Sally Eilers.",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "local"
+        },
+        {
+          "question": "Were Pavel Urysohn and Leonid Levin known for the same type of work?",
+          "ground_truth": "no",
+          "prediction": "no",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "local"
+        },
+        {
+          "question": "Are both The New Pornographers and Kings of Leon American rock bands?",
+          "ground_truth": "no",
+          "prediction": "yes",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "local"
+        },
+        {
+          "question": "750 7th Avenue and 101 Park Avenue, are located in which city?",
+          "ground_truth": "New York City",
+          "prediction": "New York City",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "local"
+        },
+        {
+          "question": "Which actress played the part of fictitious character Kimberly Ann Hart, in the franchise built around a live action superhero television series taking much of its footage from the Japanese tokusatsu 'Super Sentai'?",
+          "ground_truth": "Amy Jo Johnson",
+          "prediction": "Amy Jo Johnson",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "local"
+        },
+        {
+          "question": "Who was born first, Pablo Trapero or Aleksander Ford?",
+          "ground_truth": "Aleksander Ford",
+          "prediction": "Aleksander Ford",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "local"
+        },
+        {
+          "question": "Are Jane and First for Women both women's magazines?",
+          "ground_truth": "yes",
+          "prediction": "yes",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "local"
+        },
+        {
+          "question": "What profession does Nicholas Ray and Elia Kazan have in common?",
+          "ground_truth": "director",
+          "prediction": "director",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "local"
+        },
+        {
+          "question": "Where is the company that purchased Aixam based in?",
+          "ground_truth": "Roseau, Minnesota, USA",
+          "prediction": "Metairie, Louisiana",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "local"
+        },
+        {
+          "question": "Which documentary is about Finnish rock groups, Adam Clayton Powell or The Saimaa Gesture?",
+          "ground_truth": "The Saimaa Gesture",
+          "prediction": "The Saimaa Gesture",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "local"
+        },
+        {
+          "question": "Who was inducted into the Rock and Roll Hall of Fame, David Lee Roth or Cia Berg?",
+          "ground_truth": "David Lee Roth",
+          "prediction": "David Lee Roth",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "local"
+        },
+        {
+          "question": "Zimbabwe's Guwe Secondary School has a sister school in what New York cunty?",
+          "ground_truth": "Nassau County",
+          "prediction": "New York County",
+          "metrics": {
+            "f1": 0.4,
+            "p": 0.3333333333333333,
+            "r": 0.5,
+            "em": 0
+          },
+          "mode": "local"
+        },
+        {
+          "question": "The Royal Commission into Drug Trafficking (1977–1979) or Woodward Royal Commission was a royal commission initiated by the New South Wales Government to investigate drug trafficking in New South Wales, Australia, especially links between the New South Wales Police and Mafia, The Honoured Society, is a Calabrian 'Ndrangheta criminal confederation, started in Melbourne and currently active in all of which country?  ",
+          "ground_truth": "Australia",
+          "prediction": "Australia",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "local"
+        },
+        {
+          "question": "The 337th Flight Test Squadron (337 FLTS) was most recently part of the 46th Test Wing and based at McClellan Air Force Base, a former United States Air Force base located in the North Highlands area of Sacramento County, in which US state?",
+          "ground_truth": "California",
+          "prediction": "California",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "local"
+        },
+        {
+          "question": "The axial turbojet Pirna 014 was designed by engineers from this German aircraft and aircraft engine manufacturer based in which city?",
+          "ground_truth": "Dessau",
+          "prediction": "Pirna 014 was designed by engineers from Junkers Flugzeug- und Motorenwerke AG in Dessau, Germany.",
+          "metrics": {
+            "f1": 0.125,
+            "p": 0.06666666666666667,
+            "r": 1.0,
+            "em": 0
+          },
+          "mode": "local"
+        },
+        {
+          "question": "Which faith is designated to the University of Providence, private university accredited by the NW association of Schools and Colleges and located in a third largest city in Montana after being passed by Missoula? ",
+          "ground_truth": "Roman Catholic",
+          "prediction": "Roman Catholic",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "local"
+        },
+        {
+          "question": "Pauline Henry was known as the vocalist of a very popular cover song. Which album was this song from?",
+          "ground_truth": "The Joshua Tree",
+          "prediction": "The Chimes album",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "local"
+        },
+        {
+          "question": "Guitars for Wounded Warriors is an album that was recorded in the village in which New York county?",
+          "ground_truth": "Ulster County",
+          "prediction": "New Paltz (village), New York",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "local"
+        },
+        {
+          "question": "What American country music singer-songwriter, born in May of 1942, sang a duet with her ex-husband the same year that he released the song \"The Battle?\"",
+          "ground_truth": "Tammy Wynette",
+          "prediction": "Bobby Lewis",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "local"
+        },
+        {
+          "question": "Who was born first, Francis Nethersole or Elizabeth Stuart?",
+          "ground_truth": "Sir Francis Nethersole",
+          "prediction": "Francis Nethersole",
+          "metrics": {
+            "f1": 0.8,
+            "p": 1.0,
+            "r": 0.6666666666666666,
+            "em": 0
+          },
+          "mode": "local"
+        },
+        {
+          "question": "What does the Hacker-Pschorr Brewery have to limit in order to comply with German regulations?",
+          "ground_truth": "ingredients in beer",
+          "prediction": "Hacker-Pschorr Brewery has to limit ingredients in beer production to comply with German regulations.",
+          "metrics": {
+            "f1": 0.35294117647058826,
+            "p": 0.21428571428571427,
+            "r": 1.0,
+            "em": 0
+          },
+          "mode": "local"
+        },
+        {
+          "question": "Don Barry Mason was the founder of the Psychedelic Shamanistic Institute (PSI), which other member that's Welsh, that died on 10 April 2016?",
+          "ground_truth": "Dennis Howard Marks",
+          "prediction": "Charles Cardoza Poindexter",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "local"
+        },
+        {
+          "question": "What male actor starred in The Messenger?",
+          "ground_truth": "Robert Sheehan",
+          "prediction": "Tom Hanks",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "local"
+        },
+        {
+          "question": "Are Gin and tonic and Paloma both cocktails based on tequila?",
+          "ground_truth": "no",
+          "prediction": "No",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "local"
+        },
+        {
+          "question": "Who is older Glenn Hughes or Ross Lynch?",
+          "ground_truth": "Glenn Hughes",
+          "prediction": "Glenn Hughes",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "local"
+        },
+        {
+          "question": "In what year was the creator of the current arrangement of the \"Simpson's Theme\" born?",
+          "ground_truth": "March 28, 1941",
+          "prediction": "1988",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "local"
+        },
+        {
+          "question": "The Southern Railway runs from Vienna to Graz and the border with Slovenia at Spielfeld via the first mountain railway built in Europe to use what kind of track?",
+          "ground_truth": "standard gauge track",
+          "prediction": "standard gauge",
+          "metrics": {
+            "f1": 0.8,
+            "p": 1.0,
+            "r": 0.6666666666666666,
+            "em": 0
+          },
+          "mode": "local"
+        },
+        {
+          "question": "In what show did Cynthia Nixon receive the 2004 Primetime Emmy Award for Outstanding Supporting Actress in a Comedy Series and a Screen Actors Guild Award for her performance?",
+          "ground_truth": "Sex and the City",
+          "prediction": "Sex and the City",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "local"
+        },
+        {
+          "question": "Lee Jun-fan played what character in \"The Green Hornet\" television series?",
+          "ground_truth": "Kato",
+          "prediction": "Lee Jun-fan played the character Kato in \"The Green Hornet\" television series.",
+          "metrics": {
+            "f1": 0.18181818181818182,
+            "p": 0.1,
+            "r": 1.0,
+            "em": 0
+          },
+          "mode": "local"
+        },
+        {
+          "question": "The 1895/96 Football League season was the eighth in Football League history with Everton, their Goodison Park home, is a football stadium located in Walton, Liverpool, in which country?",
+          "ground_truth": "England",
+          "prediction": "England",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "local"
+        },
+        {
+          "question": "A Head Full of Dreams Tour is the seventh tour by Coldplay, and which had it's first show at a stadium that is known as Estadio Unico and is owned by who?",
+          "ground_truth": "Province of Buenos Aires",
+          "prediction": "Estadio Ciudad de La Plata",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "local"
+        },
+        {
+          "question": "Roger Avary (born August 23, 1965) is a Canadian film and television producer, screenwriter and director in the American mass media industry, he wrote the screenplay for Beowulf, a 2007 British-American 3D motion capture epic fantasy film, directed by who?",
+          "ground_truth": "Robert Zemeckis",
+          "prediction": "Robert Zemeckis",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "local"
+        },
+        {
+          "question": "The American Pre-Code comedy film featuring an American actress, dancer, and singer, widely known for performing in films and RKO's musical films, was released in what year?",
+          "ground_truth": "1932",
+          "prediction": "1981",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "local"
+        },
+        {
+          "question": "An edited version of \"Just the Two of Us\" reached number two on the \"Billboard\" Hot 100 behind a song written and composed by Donna Weiss and Jackie DeShannon which spend how many weeks at No. 1 on the \"Billboard\" hot 100?",
+          "ground_truth": "nine",
+          "prediction": "three weeks",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "local"
+        },
+        {
+          "question": "Which band has more members, Saint Motel or Curve?",
+          "ground_truth": "Saint Motel",
+          "prediction": "Curve",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "local"
+        },
+        {
+          "question": "\"Funnybot\" is the second episode of the fifteenth season of which American animated television series, created by Trey Parker and Matt Stone?  ",
+          "ground_truth": "South Park",
+          "prediction": "\"Funnybot\" is the second episode of the fifteenth season of the American animated television series \"South Park\", created by Trey Parker and Matt Stone.",
+          "metrics": {
+            "f1": 0.17391304347826084,
+            "p": 0.09523809523809523,
+            "r": 1.0,
+            "em": 0
+          },
+          "mode": "local"
+        },
+        {
+          "question": "Which private research university is located in Chestnut Hill, Massachusetts Boston College or Stanford University? ",
+          "ground_truth": "Boston College",
+          "prediction": "Boston College",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "local"
+        },
+        {
+          "question": "What American stage, film, and television actor  who also appeared in a large number of musicals, played Samson in the 1949 film \"Samson and Delilah\".",
+          "ground_truth": "Victor John Mature",
+          "prediction": "Victor Mature",
+          "metrics": {
+            "f1": 0.8,
+            "p": 1.0,
+            "r": 0.6666666666666666,
+            "em": 0
+          },
+          "mode": "local"
+        },
+        {
+          "question": "Iqaluit Airport and Canadian North are based out of what country?",
+          "ground_truth": "Canada",
+          "prediction": "Canada",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "local"
+        },
+        {
+          "question": "In what political party was the man who officially opened he Royal Spa Centre in 1972?",
+          "ground_truth": "Conservative",
+          "prediction": "No party mentioned in context.",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "local"
+        },
+        {
+          "question": "Which Oscar-nominated film was written by the screenwriter who wrote a 1991 romantic drama based upon a screenplay by Sooni Taraporevala?",
+          "ground_truth": "Salaam Bombay",
+          "prediction": "Howards End (film)",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "local"
+        },
+        {
+          "question": "Are both Tim McIlrath and Spike Slawson American punk rock musicians?",
+          "ground_truth": "yes",
+          "prediction": "yes",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "local"
+        },
+        {
+          "question": "The Golden Globe Award winner for best actor from \"Roseanne\" starred along what actress in Gigantic?",
+          "ground_truth": "Zooey Deschanel",
+          "prediction": "Roseanne Barr",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "local"
+        },
+        {
+          "question": "The expert mentor to the celebrities that perform on \"Splash!\" won the 2009 FINA World Championionship in the individual event at what age? ",
+          "ground_truth": "15",
+          "prediction": "15",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "local"
+        },
+        {
+          "question": "Still Da Baddest is the fourth studio album by American rapper Trina, following the poor chart performance, \"I Got a Thang for You\" featuring which American singer/songwriter, record producer, business woman, and television personality, and was born in Oakland, California?",
+          "ground_truth": "Keyshia Cole",
+          "prediction": "Keyshia Cole",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "local"
+        },
+        {
+          "question": "What profession does Am Rong and Alexandre Rockwell have in common?",
+          "ground_truth": "filmmaker",
+          "prediction": "Rong is a Chinese family name, while Alexandre Rockwell is an individual person. They do not have a common profession based on the provided context. No.",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "local"
+        },
+        {
+          "question": "El Nuevo Cojo and Golf Magazine are both special interest publications but which one is owned by Time Inc?",
+          "ground_truth": "Golf Magazine",
+          "prediction": "Golf Magazine",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "local"
+        },
+        {
+          "question": "Who funds the bowling team that includes the school bus driver for Springfield Elementary School?",
+          "ground_truth": "Mr. Burns",
+          "prediction": "The context does not provide information about who funds the bowling team that includes the school bus driver for Springfield Elementary School.",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "local"
+        },
+        {
+          "question": "What city are George Washington University Hospital and MedStar Washington Hospital Center located in?",
+          "ground_truth": "Washington, D.C.",
+          "prediction": "Washington, D.C.",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "local"
+        },
+        {
+          "question": "what is the connection between Peter O'Meara and Norman Dike?",
+          "ground_truth": "Band of Brothers",
+          "prediction": "No",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "local"
+        },
+        {
+          "question": "What author has contributed to such works as \"New Statesmen\", \"The Nation\", and \"The Atlantic\", among others, while also being being associated with Dysteleology?",
+          "ground_truth": "Christopher Hitchens",
+          "prediction": "Christopher Hitchens",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "local"
+        },
+        {
+          "question": "Who developed the prototype pacemaker used by the 34th President of the USA?",
+          "ground_truth": "R Adams Cowley",
+          "prediction": "I do not have enough information to answer.",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "local"
+        },
+        {
+          "question": "Which publishing company has published Bizarre and a sister publication devoted to the anomalous phenomena popularised by Charles Fort?",
+          "ground_truth": "Dennis Publishing",
+          "prediction": "Dennis Publishing",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "local"
+        },
+        {
+          "question": "Who performed the lead single on the album Friends in Low Places, No Fences, that reached #1 on Billboard?",
+          "ground_truth": "Garth Brooks",
+          "prediction": "Garth Brooks",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "local"
+        },
+        {
+          "question": "Hate to Feel is the tenth track on what Alice in Chains' album that peaked as number six on the Billboard 200?",
+          "ground_truth": "Dirt",
+          "prediction": "Hate to Feel is the tenth track on the album \"Dirt\" by Alice in Chains.",
+          "metrics": {
+            "f1": 0.14285714285714288,
+            "p": 0.07692307692307693,
+            "r": 1.0,
+            "em": 0
+          },
+          "mode": "local"
+        },
+        {
+          "question": "The lead singer and guitarist in the Portland, Oregon rock band consisting of John Gourley, Zach Carothers, Kyle O'Quin, Jason Sechrist and Eric Howk, goes by what alias?",
+          "ground_truth": "The Fantastic The",
+          "prediction": "The alias used by the lead singer and guitarist in the Portland, Oregon rock band is The Fantastic The.",
+          "metrics": {
+            "f1": 0.13333333333333333,
+            "p": 0.07142857142857142,
+            "r": 1.0,
+            "em": 0
+          },
+          "mode": "local"
+        },
+        {
+          "question": "What year was the winner of the 2016 Marrakesh ePrix born?",
+          "ground_truth": "1988",
+          "prediction": "1988",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "local"
+        },
+        {
+          "question": "South Korean actor Kim Yool-ho starred in what 2016 movie directed by Yeon Sang-ho Yeon Sang-ho and starring actors Gong Yoo, Jung Yu-mi, and Ma Dong-seok?",
+          "ground_truth": "Train to Busan",
+          "prediction": "Train to Busan",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "local"
+        },
+        {
+          "question": "According to the 2006 census what is the population of the city in which James Iroha Uchechukwu was born ?",
+          "ground_truth": "722,664",
+          "prediction": "Enugu, 722,664",
+          "metrics": {
+            "f1": 0.6666666666666666,
+            "p": 0.5,
+            "r": 1.0,
+            "em": 0
+          },
+          "mode": "local"
+        },
+        {
+          "question": "What actor in the film D.C. Cab also had a role in the TV series Barney Miller?",
+          "ground_truth": "Max Gail",
+          "prediction": "Jim Moody",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "local"
+        },
+        {
+          "question": "Which industry do Richard Hawley and Chicago's Catherine belong to? ",
+          "ground_truth": "rock band",
+          "prediction": "Richard Hawley and Chicago's Catherine belong to the music industry.",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "local"
+        },
+        {
+          "question": "Are Pam Veasey and Jon Jost both American?",
+          "ground_truth": "yes",
+          "prediction": "yes",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "local"
+        },
+        {
+          "question": "Maurice Hines and his brother were famous for what?",
+          "ground_truth": "dancer Gregory Hines",
+          "prediction": "Maurice Hines and his brother were famous for being dancers.",
+          "metrics": {
+            "f1": 0.15384615384615383,
+            "p": 0.1,
+            "r": 0.3333333333333333,
+            "em": 0
+          },
+          "mode": "local"
+        },
+        {
+          "question": "Are the New Orleans Outfall Canals the same length as the Augusta Canal?",
+          "ground_truth": "yes",
+          "prediction": "No",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "local"
+        },
+        {
+          "question": "In which stadium do the teams owned by Myra Kraft's husband play?",
+          "ground_truth": "Gillette Stadium",
+          "prediction": "Gillette Stadium",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "local"
+        },
+        {
+          "question": "What southern California based band covered Blue Öyster Cult's Godzilla?",
+          "ground_truth": "Fu Manchu",
+          "prediction": "Racer X",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "local"
+        },
+        {
+          "question": "The Swedish-British entertainment studio executive and film executive producer, who was the Executive producer for a 2016 American action thriller film directed by Babak Najafi, currently serve?",
+          "ground_truth": "CEO of Lionsgate UK & Europe",
+          "prediction": "Zygi Kamasa",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "local"
+        },
+        {
+          "question": "an Emmy Award winner and two-time Tony Award winner, was on the episode 15 of the third season of \"Chuck\". what is her name ?",
+          "ground_truth": "Swoosie Kurtz",
+          "prediction": "Cynthia Nixon",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "local"
+        },
+        {
+          "question": "What is the current name of the Atlanta Mansion built for the daughter of the 41st Mayor of Atlanta, Georgia?",
+          "ground_truth": "Lullwater Estate",
+          "prediction": "No",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "local"
+        },
+        {
+          "question": "Who invented the type of script used in autographs?",
+          "ground_truth": "the Sumerians",
+          "prediction": "Alexandre Alexeieff",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "local"
+        },
+        {
+          "question": "Approximately what percentage of the global population is made up of the ethnic group Princess Fragrant was produced to improve relations with?",
+          "ground_truth": "17%",
+          "prediction": "Han Chinese",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "local"
+        },
+        {
+          "question": "The Boren-McCurdy proposals were partially brought about by which Oklahoma politician in 1992?",
+          "ground_truth": "David Lyle Boren",
+          "prediction": "David Boren",
+          "metrics": {
+            "f1": 0.8,
+            "p": 1.0,
+            "r": 0.6666666666666666,
+            "em": 0
+          },
+          "mode": "local"
+        },
+        {
+          "question": "The Thoen Stone is on display at a museum in what county?",
+          "ground_truth": "Lawrence County",
+          "prediction": "Deadwood",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "local"
+        },
+        {
+          "question": "Is Children's National Medical Center or MedStar Washington Hospital Center the largest private hospital in Washington, D.C.?",
+          "ground_truth": "MedStar Washington Hospital Center",
+          "prediction": "MedStar Washington Hospital Center",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "local"
+        }
+      ]
+    },
+    "global": {
+      "f1": [
+        1.0,
+        1.0,
+        0.8,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        0.8,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.11764705882352941,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.09302325581395349,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.5454545454545454,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.33333333333333337,
+        0.0,
+        0.0,
+        1.0,
+        0.4444444444444445,
+        0.0,
+        0.8,
+        1.0,
+        0.19999999999999998,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0851063829787234,
+        0.17391304347826084,
+        1.0,
+        0.8,
+        1.0,
+        0.6666666666666666,
+        0.0,
+        1.0,
+        0.4,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        0.07407407407407407,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.06896551724137931,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.8,
+        0.5,
+        1.0
+      ],
+      "precision": [
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0625,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.04878048780487805,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.375,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.2,
+        0.0,
+        0.0,
+        1.0,
+        0.2857142857142857,
+        0.0,
+        1.0,
+        1.0,
+        0.1111111111111111,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        0.044444444444444446,
+        0.09523809523809523,
+        1.0,
+        1.0,
+        1.0,
+        0.5,
+        0.0,
+        1.0,
+        0.25,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        0.038461538461538464,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.038461538461538464,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.5,
+        1.0
+      ],
+      "recall": [
+        1.0,
+        1.0,
+        0.6666666666666666,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        0.6666666666666666,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        0.6666666666666666,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        0.6666666666666666,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.3333333333333333,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.6666666666666666,
+        0.5,
+        1.0
+      ],
+      "em": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "details": [
+        {
+          "question": "Which magazine was started first Arthur's Magazine or First for Women?",
+          "ground_truth": "Arthur's Magazine",
+          "prediction": "Arthur's Magazine",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "global"
+        },
+        {
+          "question": "The Oberoi family is part of a hotel company that has a head office in what city?",
+          "ground_truth": "Delhi",
+          "prediction": "Delhi",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "global"
+        },
+        {
+          "question": "Musician and satirist Allie Goertz wrote a song about the \"The Simpsons\" character Milhouse, who Matt Groening named after who?",
+          "ground_truth": "President Richard Nixon",
+          "prediction": "Richard Nixon",
+          "metrics": {
+            "f1": 0.8,
+            "p": 1.0,
+            "r": 0.6666666666666666,
+            "em": 0
+          },
+          "mode": "global"
+        },
+        {
+          "question": " What nationality was James Henry Miller's wife?",
+          "ground_truth": "American",
+          "prediction": "English",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "global"
+        },
+        {
+          "question": "Cadmium Chloride is slightly soluble in this chemical, it is also called what?",
+          "ground_truth": "alcohol",
+          "prediction": "Water",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "global"
+        },
+        {
+          "question": "Which tennis player won more Grand Slam titles, Henri Leconte or Jonathan Stark?",
+          "ground_truth": "Jonathan Stark",
+          "prediction": "Steffi Graf",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "global"
+        },
+        {
+          "question": "Which genus of moth in the world's seventh-largest country contains only one species?",
+          "ground_truth": "Crambidae",
+          "prediction": "Nepita",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "global"
+        },
+        {
+          "question": "Who was once considered the best kick boxer in the world, however he has been involved in a number of controversies relating to his \"unsportsmanlike conducts\" in the sport and crimes of violence outside of the ring.",
+          "ground_truth": "Badr Hari",
+          "prediction": "Badr Hari",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "global"
+        },
+        {
+          "question": "The Dutch-Belgian television series that \"House of Anubis\" was based on first aired in what year?",
+          "ground_truth": "2006",
+          "prediction": "2006",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "global"
+        },
+        {
+          "question": "What is the length of the track where the 2013 Liqui Moly Bathurst 12 Hour was staged?",
+          "ground_truth": "6.213 km long",
+          "prediction": "6.213 km",
+          "metrics": {
+            "f1": 0.8,
+            "p": 1.0,
+            "r": 0.6666666666666666,
+            "em": 0
+          },
+          "mode": "global"
+        },
+        {
+          "question": "Fast Cars, Danger, Fire and Knives includes guest appearances from which hip hop record executive?",
+          "ground_truth": "Jaime Meline",
+          "prediction": "Blockhead",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "global"
+        },
+        {
+          "question": "Gunmen from Laredo starred which narrator of \"Frontier\"?",
+          "ground_truth": "Walter Darwin Coy",
+          "prediction": "Buck Taylor",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "global"
+        },
+        {
+          "question": "Where did the form of music played by Die Rhöner Säuwäntzt originate?",
+          "ground_truth": "United States",
+          "prediction": "Die Rhöner Säuwäntzt's music form originated in Eichenzell-Lütter, Hessen, Germany.",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "global"
+        },
+        {
+          "question": "In which American football game was Malcolm Smith named Most Valuable player?",
+          "ground_truth": "Super Bowl XLVIII",
+          "prediction": "Super Bowl XLVIII",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "global"
+        },
+        {
+          "question": "What U.S Highway gives access to Zilpo Road, and is also known as Midland Trail?",
+          "ground_truth": "US 60",
+          "prediction": "US 60",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "global"
+        },
+        {
+          "question": "The 1988 American comedy film, The Great Outdoors, starred a four-time Academy Award nominee, who received a star on the Hollywood Walk of Fame in what year?",
+          "ground_truth": "2006",
+          "prediction": "1960",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "global"
+        },
+        {
+          "question": "What are the names of the current members of  American heavy metal band who wrote the music for  Hurt Locker The Musical? ",
+          "ground_truth": "Hetfield and Ulrich, longtime lead guitarist Kirk Hammett, and bassist Robert Trujillo.",
+          "prediction": "Metallica",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "global"
+        },
+        {
+          "question": "Human Error\" is the season finale of the third season of a tv show that aired on what network?",
+          "ground_truth": "Fox",
+          "prediction": "Human Error\" is the season finale of the third season of a tv show that aired on Fox network.",
+          "metrics": {
+            "f1": 0.11764705882352941,
+            "p": 0.0625,
+            "r": 1.0,
+            "em": 0
+          },
+          "mode": "global"
+        },
+        {
+          "question": "Dua Lipa, an English singer, songwriter and model, the album spawned the number-one single \"New Rules\" is a song by English singer Dua Lipa from her eponymous debut studio album, released in what year?",
+          "ground_truth": "2017",
+          "prediction": "2017",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "global"
+        },
+        {
+          "question": "American politician Joe Heck ran unsuccessfully against Democrat Catherine Cortez Masto, a woman who previously served as the 32nd Attorney General of where?",
+          "ground_truth": "Nevada",
+          "prediction": "Nevada",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "global"
+        },
+        {
+          "question": "Which state does the drug stores, of which the CEO is Warren Bryant, are located?",
+          "ground_truth": "Hawaii",
+          "prediction": "California",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "global"
+        },
+        {
+          "question": "Which  American politician did Donahue replaced ",
+          "ground_truth": "Kelli Ward",
+          "prediction": "Dan Donahue replaced Beth Kavanagh in a political role.",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "global"
+        },
+        {
+          "question": "Which band was founded first, Hole, the rock band that Courtney Love was a frontwoman of, or The Wolfhounds?",
+          "ground_truth": "The Wolfhounds",
+          "prediction": "The Wolfhounds",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "global"
+        },
+        {
+          "question": "How old is the female main protagonist of Catching Fire?",
+          "ground_truth": "16-year-old",
+          "prediction": "The reference to the age of the female main protagonist of Catching Fire is not directly provided in the context.",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "global"
+        },
+        {
+          "question": "Chang Ucchin was born in korea during a time that ended with the conclusion of what? ",
+          "ground_truth": "World War II",
+          "prediction": "Korea under Japanese rule",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "global"
+        },
+        {
+          "question": "Who is the director of the 2003 film which has scenes in it filmed at the Quality Cafe in Los Angeles?",
+          "ground_truth": "Todd Phillips",
+          "prediction": "Todd Phillips",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "global"
+        },
+        {
+          "question": "New Faces of 1952 is a musical revue with songs and comedy skits, it helped jump start the career of which young performer, and American actress?",
+          "ground_truth": "Carol Lawrence",
+          "prediction": "New Faces of 1952 helped jump start the career of performers including Paul Lynde, Alice Ghostley, Eartha Kitt, Robert Clary, Carol Lawrence, Ronny Graham, Mel Brooks (as Melvin Brooks), and lyricist Sheldon Harnick. An American actress associated with this revue is Carol Lawrence.",
+          "metrics": {
+            "f1": 0.09302325581395349,
+            "p": 0.04878048780487805,
+            "r": 1.0,
+            "em": 0
+          },
+          "mode": "global"
+        },
+        {
+          "question": "Were Pavel Urysohn and Leonid Levin known for the same type of work?",
+          "ground_truth": "no",
+          "prediction": "no",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "global"
+        },
+        {
+          "question": "Are both The New Pornographers and Kings of Leon American rock bands?",
+          "ground_truth": "no",
+          "prediction": "no",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "global"
+        },
+        {
+          "question": "750 7th Avenue and 101 Park Avenue, are located in which city?",
+          "ground_truth": "New York City",
+          "prediction": "New York City",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "global"
+        },
+        {
+          "question": "Which actress played the part of fictitious character Kimberly Ann Hart, in the franchise built around a live action superhero television series taking much of its footage from the Japanese tokusatsu 'Super Sentai'?",
+          "ground_truth": "Amy Jo Johnson",
+          "prediction": "Amy Jo Johnson",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "global"
+        },
+        {
+          "question": "Who was born first, Pablo Trapero or Aleksander Ford?",
+          "ground_truth": "Aleksander Ford",
+          "prediction": "Aleksander Ford",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "global"
+        },
+        {
+          "question": "Are Jane and First for Women both women's magazines?",
+          "ground_truth": "yes",
+          "prediction": "yes",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "global"
+        },
+        {
+          "question": "What profession does Nicholas Ray and Elia Kazan have in common?",
+          "ground_truth": "director",
+          "prediction": "director",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "global"
+        },
+        {
+          "question": "Where is the company that purchased Aixam based in?",
+          "ground_truth": "Roseau, Minnesota, USA",
+          "prediction": "Polaris Industries is based in Roseau, Minnesota, USA.",
+          "metrics": {
+            "f1": 0.5454545454545454,
+            "p": 0.375,
+            "r": 1.0,
+            "em": 0
+          },
+          "mode": "global"
+        },
+        {
+          "question": "Which documentary is about Finnish rock groups, Adam Clayton Powell or The Saimaa Gesture?",
+          "ground_truth": "The Saimaa Gesture",
+          "prediction": "The Saimaa Gesture",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "global"
+        },
+        {
+          "question": "Who was inducted into the Rock and Roll Hall of Fame, David Lee Roth or Cia Berg?",
+          "ground_truth": "David Lee Roth",
+          "prediction": "David Lee Roth",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "global"
+        },
+        {
+          "question": "Zimbabwe's Guwe Secondary School has a sister school in what New York cunty?",
+          "ground_truth": "Nassau County",
+          "prediction": "Carle Place, New York",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "global"
+        },
+        {
+          "question": "The Royal Commission into Drug Trafficking (1977–1979) or Woodward Royal Commission was a royal commission initiated by the New South Wales Government to investigate drug trafficking in New South Wales, Australia, especially links between the New South Wales Police and Mafia, The Honoured Society, is a Calabrian 'Ndrangheta criminal confederation, started in Melbourne and currently active in all of which country?  ",
+          "ground_truth": "Australia",
+          "prediction": "Australia",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "global"
+        },
+        {
+          "question": "The 337th Flight Test Squadron (337 FLTS) was most recently part of the 46th Test Wing and based at McClellan Air Force Base, a former United States Air Force base located in the North Highlands area of Sacramento County, in which US state?",
+          "ground_truth": "California",
+          "prediction": "California",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "global"
+        },
+        {
+          "question": "The axial turbojet Pirna 014 was designed by engineers from this German aircraft and aircraft engine manufacturer based in which city?",
+          "ground_truth": "Dessau",
+          "prediction": "East Germany",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "global"
+        },
+        {
+          "question": "Which faith is designated to the University of Providence, private university accredited by the NW association of Schools and Colleges and located in a third largest city in Montana after being passed by Missoula? ",
+          "ground_truth": "Roman Catholic",
+          "prediction": "United Methodist Church-affiliated",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "global"
+        },
+        {
+          "question": "Pauline Henry was known as the vocalist of a very popular cover song. Which album was this song from?",
+          "ground_truth": "The Joshua Tree",
+          "prediction": "The Chimes",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "global"
+        },
+        {
+          "question": "Guitars for Wounded Warriors is an album that was recorded in the village in which New York county?",
+          "ground_truth": "Ulster County",
+          "prediction": "New Paltz, New York",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "global"
+        },
+        {
+          "question": "What American country music singer-songwriter, born in May of 1942, sang a duet with her ex-husband the same year that he released the song \"The Battle?\"",
+          "ground_truth": "Tammy Wynette",
+          "prediction": "Bobby Lewis",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "global"
+        },
+        {
+          "question": "Who was born first, Francis Nethersole or Elizabeth Stuart?",
+          "ground_truth": "Sir Francis Nethersole",
+          "prediction": "Elizabeth Stuart",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "global"
+        },
+        {
+          "question": "What does the Hacker-Pschorr Brewery have to limit in order to comply with German regulations?",
+          "ground_truth": "ingredients in beer",
+          "prediction": "Hacker-Pschorr Brewery has to limit its beer ingredients in order to comply with German regulations.",
+          "metrics": {
+            "f1": 0.33333333333333337,
+            "p": 0.2,
+            "r": 1.0,
+            "em": 0
+          },
+          "mode": "global"
+        },
+        {
+          "question": "Don Barry Mason was the founder of the Psychedelic Shamanistic Institute (PSI), which other member that's Welsh, that died on 10 April 2016?",
+          "ground_truth": "Dennis Howard Marks",
+          "prediction": "No reference to a Welsh member of the Psychedelic Shamanistic Institute (PSI) who died on 10 April 2016 was found in the provided context.",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "global"
+        },
+        {
+          "question": "What male actor starred in The Messenger?",
+          "ground_truth": "Robert Sheehan",
+          "prediction": "The reference to \"The Messenger\" is not found in the provided context.",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "global"
+        },
+        {
+          "question": "Are Gin and tonic and Paloma both cocktails based on tequila?",
+          "ground_truth": "no",
+          "prediction": "no",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "global"
+        },
+        {
+          "question": "Who is older Glenn Hughes or Ross Lynch?",
+          "ground_truth": "Glenn Hughes",
+          "prediction": "Glenn Hughes is older than Ross Lynch.",
+          "metrics": {
+            "f1": 0.4444444444444445,
+            "p": 0.2857142857142857,
+            "r": 1.0,
+            "em": 0
+          },
+          "mode": "global"
+        },
+        {
+          "question": "In what year was the creator of the current arrangement of the \"Simpson's Theme\" born?",
+          "ground_truth": "March 28, 1941",
+          "prediction": "1953",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "global"
+        },
+        {
+          "question": "The Southern Railway runs from Vienna to Graz and the border with Slovenia at Spielfeld via the first mountain railway built in Europe to use what kind of track?",
+          "ground_truth": "standard gauge track",
+          "prediction": "standard gauge",
+          "metrics": {
+            "f1": 0.8,
+            "p": 1.0,
+            "r": 0.6666666666666666,
+            "em": 0
+          },
+          "mode": "global"
+        },
+        {
+          "question": "In what show did Cynthia Nixon receive the 2004 Primetime Emmy Award for Outstanding Supporting Actress in a Comedy Series and a Screen Actors Guild Award for her performance?",
+          "ground_truth": "Sex and the City",
+          "prediction": "Sex and the City",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "global"
+        },
+        {
+          "question": "Lee Jun-fan played what character in \"The Green Hornet\" television series?",
+          "ground_truth": "Kato",
+          "prediction": "Lee Jun-fan played Kato in \"The Green Hornet\" television series.",
+          "metrics": {
+            "f1": 0.19999999999999998,
+            "p": 0.1111111111111111,
+            "r": 1.0,
+            "em": 0
+          },
+          "mode": "global"
+        },
+        {
+          "question": "The 1895/96 Football League season was the eighth in Football League history with Everton, their Goodison Park home, is a football stadium located in Walton, Liverpool, in which country?",
+          "ground_truth": "England",
+          "prediction": "England",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "global"
+        },
+        {
+          "question": "A Head Full of Dreams Tour is the seventh tour by Coldplay, and which had it's first show at a stadium that is known as Estadio Unico and is owned by who?",
+          "ground_truth": "Province of Buenos Aires",
+          "prediction": "Estadio Ciudad de La Plata",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "global"
+        },
+        {
+          "question": "Roger Avary (born August 23, 1965) is a Canadian film and television producer, screenwriter and director in the American mass media industry, he wrote the screenplay for Beowulf, a 2007 British-American 3D motion capture epic fantasy film, directed by who?",
+          "ground_truth": "Robert Zemeckis",
+          "prediction": "Robert Zemeckis",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "global"
+        },
+        {
+          "question": "The American Pre-Code comedy film featuring an American actress, dancer, and singer, widely known for performing in films and RKO's musical films, was released in what year?",
+          "ground_truth": "1932",
+          "prediction": "1932",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "global"
+        },
+        {
+          "question": "An edited version of \"Just the Two of Us\" reached number two on the \"Billboard\" Hot 100 behind a song written and composed by Donna Weiss and Jackie DeShannon which spend how many weeks at No. 1 on the \"Billboard\" hot 100?",
+          "ground_truth": "nine",
+          "prediction": "9 weeks",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "global"
+        },
+        {
+          "question": "Which band has more members, Saint Motel or Curve?",
+          "ground_truth": "Saint Motel",
+          "prediction": "Curve has more members than Saint Motel. Curve is a duo consisting of Toni Halliday and Dean Garcia, while Saint Motel is an American indie pop band with four members: A/J Jackson (lead vocals, guitar, piano), Aaron Sharp (lead guitar), Dak Lerdamornpong (bass), and Greg Erwin (drums).",
+          "metrics": {
+            "f1": 0.0851063829787234,
+            "p": 0.044444444444444446,
+            "r": 1.0,
+            "em": 0
+          },
+          "mode": "global"
+        },
+        {
+          "question": "\"Funnybot\" is the second episode of the fifteenth season of which American animated television series, created by Trey Parker and Matt Stone?  ",
+          "ground_truth": "South Park",
+          "prediction": "\"Funnybot\" is the second episode of the fifteenth season of \"South Park\", an American animated television series created by Trey Parker and Matt Stone.",
+          "metrics": {
+            "f1": 0.17391304347826084,
+            "p": 0.09523809523809523,
+            "r": 1.0,
+            "em": 0
+          },
+          "mode": "global"
+        },
+        {
+          "question": "Which private research university is located in Chestnut Hill, Massachusetts Boston College or Stanford University? ",
+          "ground_truth": "Boston College",
+          "prediction": "Boston College",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "global"
+        },
+        {
+          "question": "What American stage, film, and television actor  who also appeared in a large number of musicals, played Samson in the 1949 film \"Samson and Delilah\".",
+          "ground_truth": "Victor John Mature",
+          "prediction": "Victor Mature",
+          "metrics": {
+            "f1": 0.8,
+            "p": 1.0,
+            "r": 0.6666666666666666,
+            "em": 0
+          },
+          "mode": "global"
+        },
+        {
+          "question": "Iqaluit Airport and Canadian North are based out of what country?",
+          "ground_truth": "Canada",
+          "prediction": "Canada",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "global"
+        },
+        {
+          "question": "In what political party was the man who officially opened he Royal Spa Centre in 1972?",
+          "ground_truth": "Conservative",
+          "prediction": "Conservative Party",
+          "metrics": {
+            "f1": 0.6666666666666666,
+            "p": 0.5,
+            "r": 1.0,
+            "em": 0
+          },
+          "mode": "global"
+        },
+        {
+          "question": "Which Oscar-nominated film was written by the screenwriter who wrote a 1991 romantic drama based upon a screenplay by Sooni Taraporevala?",
+          "ground_truth": "Salaam Bombay",
+          "prediction": "The Namesake (film)",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "global"
+        },
+        {
+          "question": "Are both Tim McIlrath and Spike Slawson American punk rock musicians?",
+          "ground_truth": "yes",
+          "prediction": "yes",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "global"
+        },
+        {
+          "question": "The Golden Globe Award winner for best actor from \"Roseanne\" starred along what actress in Gigantic?",
+          "ground_truth": "Zooey Deschanel",
+          "prediction": "John Goodman starred alongside Zooey Deschanel in Gigantic.",
+          "metrics": {
+            "f1": 0.4,
+            "p": 0.25,
+            "r": 1.0,
+            "em": 0
+          },
+          "mode": "global"
+        },
+        {
+          "question": "The expert mentor to the celebrities that perform on \"Splash!\" won the 2009 FINA World Championionship in the individual event at what age? ",
+          "ground_truth": "15",
+          "prediction": "15",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "global"
+        },
+        {
+          "question": "Still Da Baddest is the fourth studio album by American rapper Trina, following the poor chart performance, \"I Got a Thang for You\" featuring which American singer/songwriter, record producer, business woman, and television personality, and was born in Oakland, California?",
+          "ground_truth": "Keyshia Cole",
+          "prediction": "Keyshia Cole",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "global"
+        },
+        {
+          "question": "What profession does Am Rong and Alexandre Rockwell have in common?",
+          "ground_truth": "filmmaker",
+          "prediction": "filmmaker",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "global"
+        },
+        {
+          "question": "El Nuevo Cojo and Golf Magazine are both special interest publications but which one is owned by Time Inc?",
+          "ground_truth": "Golf Magazine",
+          "prediction": "Golf Magazine",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "global"
+        },
+        {
+          "question": "Who funds the bowling team that includes the school bus driver for Springfield Elementary School?",
+          "ground_truth": "Mr. Burns",
+          "prediction": "$2.5 million",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "global"
+        },
+        {
+          "question": "What city are George Washington University Hospital and MedStar Washington Hospital Center located in?",
+          "ground_truth": "Washington, D.C.",
+          "prediction": "Washington, D.C.",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "global"
+        },
+        {
+          "question": "what is the connection between Peter O'Meara and Norman Dike?",
+          "ground_truth": "Band of Brothers",
+          "prediction": "No connection provided in context.",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "global"
+        },
+        {
+          "question": "What author has contributed to such works as \"New Statesmen\", \"The Nation\", and \"The Atlantic\", among others, while also being being associated with Dysteleology?",
+          "ground_truth": "Christopher Hitchens",
+          "prediction": "Michael D. Swords",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "global"
+        },
+        {
+          "question": "Who developed the prototype pacemaker used by the 34th President of the USA?",
+          "ground_truth": "R Adams Cowley",
+          "prediction": "Dwight D. Eisenhower",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "global"
+        },
+        {
+          "question": "Which publishing company has published Bizarre and a sister publication devoted to the anomalous phenomena popularised by Charles Fort?",
+          "ground_truth": "Dennis Publishing",
+          "prediction": "Dennis Publishing",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "global"
+        },
+        {
+          "question": "Who performed the lead single on the album Friends in Low Places, No Fences, that reached #1 on Billboard?",
+          "ground_truth": "Garth Brooks",
+          "prediction": "Garth Brooks",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "global"
+        },
+        {
+          "question": "Hate to Feel is the tenth track on what Alice in Chains' album that peaked as number six on the Billboard 200?",
+          "ground_truth": "Dirt",
+          "prediction": "Dirt",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "global"
+        },
+        {
+          "question": "The lead singer and guitarist in the Portland, Oregon rock band consisting of John Gourley, Zach Carothers, Kyle O'Quin, Jason Sechrist and Eric Howk, goes by what alias?",
+          "ground_truth": "The Fantastic The",
+          "prediction": "The lead singer and guitarist in the Portland, Oregon rock band consisting of John Gourley, Zach Carothers, Kyle O'Quin, Jason Sechrist and Eric Howk goes by the alias The Fantastic The.",
+          "metrics": {
+            "f1": 0.07407407407407407,
+            "p": 0.038461538461538464,
+            "r": 1.0,
+            "em": 0
+          },
+          "mode": "global"
+        },
+        {
+          "question": "What year was the winner of the 2016 Marrakesh ePrix born?",
+          "ground_truth": "1988",
+          "prediction": "1985",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "global"
+        },
+        {
+          "question": "South Korean actor Kim Yool-ho starred in what 2016 movie directed by Yeon Sang-ho Yeon Sang-ho and starring actors Gong Yoo, Jung Yu-mi, and Ma Dong-seok?",
+          "ground_truth": "Train to Busan",
+          "prediction": "Train to Busan",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "global"
+        },
+        {
+          "question": "According to the 2006 census what is the population of the city in which James Iroha Uchechukwu was born ?",
+          "ground_truth": "722,664",
+          "prediction": "722,664",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "global"
+        },
+        {
+          "question": "What actor in the film D.C. Cab also had a role in the TV series Barney Miller?",
+          "ground_truth": "Max Gail",
+          "prediction": "Steve Landesberg",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "global"
+        },
+        {
+          "question": "Which industry do Richard Hawley and Chicago's Catherine belong to? ",
+          "ground_truth": "rock band",
+          "prediction": "music industry",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "global"
+        },
+        {
+          "question": "Are Pam Veasey and Jon Jost both American?",
+          "ground_truth": "yes",
+          "prediction": "yes",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "global"
+        },
+        {
+          "question": "Maurice Hines and his brother were famous for what?",
+          "ground_truth": "dancer Gregory Hines",
+          "prediction": "Maurice Hines and his brother were famous for being actors, dancers, and singers associated with Broadway performances and musical anthologies reflecting African-American history in American music.",
+          "metrics": {
+            "f1": 0.06896551724137931,
+            "p": 0.038461538461538464,
+            "r": 0.3333333333333333,
+            "em": 0
+          },
+          "mode": "global"
+        },
+        {
+          "question": "Are the New Orleans Outfall Canals the same length as the Augusta Canal?",
+          "ground_truth": "yes",
+          "prediction": "no",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "global"
+        },
+        {
+          "question": "In which stadium do the teams owned by Myra Kraft's husband play?",
+          "ground_truth": "Gillette Stadium",
+          "prediction": "Gillette Stadium",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "global"
+        },
+        {
+          "question": "What southern California based band covered Blue Öyster Cult's Godzilla?",
+          "ground_truth": "Fu Manchu",
+          "prediction": "Fu Manchu",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "global"
+        },
+        {
+          "question": "The Swedish-British entertainment studio executive and film executive producer, who was the Executive producer for a 2016 American action thriller film directed by Babak Najafi, currently serve?",
+          "ground_truth": "CEO of Lionsgate UK & Europe",
+          "prediction": "Zygi Kamasa",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "global"
+        },
+        {
+          "question": "an Emmy Award winner and two-time Tony Award winner, was on the episode 15 of the third season of \"Chuck\". what is her name ?",
+          "ground_truth": "Swoosie Kurtz",
+          "prediction": "Patti Ann LuPone",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "global"
+        },
+        {
+          "question": "What is the current name of the Atlanta Mansion built for the daughter of the 41st Mayor of Atlanta, Georgia?",
+          "ground_truth": "Lullwater Estate",
+          "prediction": "Lullwater Estate",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "global"
+        },
+        {
+          "question": "Who invented the type of script used in autographs?",
+          "ground_truth": "the Sumerians",
+          "prediction": "An autograph in Assyriology is the hand-copy of a cuneiform clay-tablet. Producing an autograph is often the first step of a tablet's archaeological interpretation and the autograph is frequently the authoritative form that is published as source material",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "global"
+        },
+        {
+          "question": "Approximately what percentage of the global population is made up of the ethnic group Princess Fragrant was produced to improve relations with?",
+          "ground_truth": "17%",
+          "prediction": "92%",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "global"
+        },
+        {
+          "question": "The Boren-McCurdy proposals were partially brought about by which Oklahoma politician in 1992?",
+          "ground_truth": "David Lyle Boren",
+          "prediction": "David Boren",
+          "metrics": {
+            "f1": 0.8,
+            "p": 1.0,
+            "r": 0.6666666666666666,
+            "em": 0
+          },
+          "mode": "global"
+        },
+        {
+          "question": "The Thoen Stone is on display at a museum in what county?",
+          "ground_truth": "Lawrence County",
+          "prediction": "Yarmouth County",
+          "metrics": {
+            "f1": 0.5,
+            "p": 0.5,
+            "r": 0.5,
+            "em": 0
+          },
+          "mode": "global"
+        },
+        {
+          "question": "Is Children's National Medical Center or MedStar Washington Hospital Center the largest private hospital in Washington, D.C.?",
+          "ground_truth": "MedStar Washington Hospital Center",
+          "prediction": "MedStar Washington Hospital Center",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "global"
+        }
+      ]
+    },
+    "hybrid": {
+      "f1": [
+        1.0,
+        1.0,
+        0.8,
+        0.2857142857142857,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        0.8,
+        0.0,
+        0.8,
+        0.0,
+        1.0,
+        0.8,
+        0.0,
+        0.0,
+        0.6666666666666666,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        0.09756097560975609,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.6666666666666666,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        0.11764705882352941,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.28571428571428575,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        0.8,
+        1.0,
+        0.19999999999999998,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        0.8,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.4,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.2222222222222222,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        0.125,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        0.06896551724137931,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.8,
+        1.0,
+        1.0
+      ],
+      "precision": [
+        1.0,
+        1.0,
+        1.0,
+        0.16666666666666666,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        0.6666666666666666,
+        0.0,
+        0.0,
+        0.5,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        0.05128205128205128,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.5,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0625,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.25,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        0.1111111111111111,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.25,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.125,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        0.06666666666666667,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        0.038461538461538464,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "recall": [
+        1.0,
+        1.0,
+        0.6666666666666666,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        0.6666666666666666,
+        0.0,
+        0.6666666666666666,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.3333333333333333,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        0.6666666666666666,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        0.6666666666666666,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        0.3333333333333333,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.6666666666666666,
+        1.0,
+        1.0
+      ],
+      "em": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "details": [
+        {
+          "question": "Which magazine was started first Arthur's Magazine or First for Women?",
+          "ground_truth": "Arthur's Magazine",
+          "prediction": "Arthur's Magazine",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "The Oberoi family is part of a hotel company that has a head office in what city?",
+          "ground_truth": "Delhi",
+          "prediction": "Delhi",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "Musician and satirist Allie Goertz wrote a song about the \"The Simpsons\" character Milhouse, who Matt Groening named after who?",
+          "ground_truth": "President Richard Nixon",
+          "prediction": "Richard Nixon",
+          "metrics": {
+            "f1": 0.8,
+            "p": 1.0,
+            "r": 0.6666666666666666,
+            "em": 0
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": " What nationality was James Henry Miller's wife?",
+          "ground_truth": "American",
+          "prediction": "June Miller was of American nationality.",
+          "metrics": {
+            "f1": 0.2857142857142857,
+            "p": 0.16666666666666666,
+            "r": 1.0,
+            "em": 0
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "Cadmium Chloride is slightly soluble in this chemical, it is also called what?",
+          "ground_truth": "alcohol",
+          "prediction": "Water Soluble",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "Which tennis player won more Grand Slam titles, Henri Leconte or Jonathan Stark?",
+          "ground_truth": "Jonathan Stark",
+          "prediction": "Jonathan Stark",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "Which genus of moth in the world's seventh-largest country contains only one species?",
+          "ground_truth": "Crambidae",
+          "prediction": "Nepita",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "Who was once considered the best kick boxer in the world, however he has been involved in a number of controversies relating to his \"unsportsmanlike conducts\" in the sport and crimes of violence outside of the ring.",
+          "ground_truth": "Badr Hari",
+          "prediction": "Badr Hari",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "The Dutch-Belgian television series that \"House of Anubis\" was based on first aired in what year?",
+          "ground_truth": "2006",
+          "prediction": "2006",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "What is the length of the track where the 2013 Liqui Moly Bathurst 12 Hour was staged?",
+          "ground_truth": "6.213 km long",
+          "prediction": "6.213 km",
+          "metrics": {
+            "f1": 0.8,
+            "p": 1.0,
+            "r": 0.6666666666666666,
+            "em": 0
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "Fast Cars, Danger, Fire and Knives includes guest appearances from which hip hop record executive?",
+          "ground_truth": "Jaime Meline",
+          "prediction": "El-P",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "Gunmen from Laredo starred which narrator of \"Frontier\"?",
+          "ground_truth": "Walter Darwin Coy",
+          "prediction": "Walter Coy",
+          "metrics": {
+            "f1": 0.8,
+            "p": 1.0,
+            "r": 0.6666666666666666,
+            "em": 0
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "Where did the form of music played by Die Rhöner Säuwäntzt originate?",
+          "ground_truth": "United States",
+          "prediction": "Skiffle-Blues",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "In which American football game was Malcolm Smith named Most Valuable player?",
+          "ground_truth": "Super Bowl XLVIII",
+          "prediction": "Super Bowl XLVIII",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "What U.S Highway gives access to Zilpo Road, and is also known as Midland Trail?",
+          "ground_truth": "US 60",
+          "prediction": "US Route 60",
+          "metrics": {
+            "f1": 0.8,
+            "p": 0.6666666666666666,
+            "r": 1.0,
+            "em": 0
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "The 1988 American comedy film, The Great Outdoors, starred a four-time Academy Award nominee, who received a star on the Hollywood Walk of Fame in what year?",
+          "ground_truth": "2006",
+          "prediction": "1988",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "What are the names of the current members of  American heavy metal band who wrote the music for  Hurt Locker The Musical? ",
+          "ground_truth": "Hetfield and Ulrich, longtime lead guitarist Kirk Hammett, and bassist Robert Trujillo.",
+          "prediction": "Robb Flynn, Dave McClain, Phil Demmel, Jared MacEachern",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "Human Error\" is the season finale of the third season of a tv show that aired on what network?",
+          "ground_truth": "Fox",
+          "prediction": "Fox network",
+          "metrics": {
+            "f1": 0.6666666666666666,
+            "p": 0.5,
+            "r": 1.0,
+            "em": 0
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "Dua Lipa, an English singer, songwriter and model, the album spawned the number-one single \"New Rules\" is a song by English singer Dua Lipa from her eponymous debut studio album, released in what year?",
+          "ground_truth": "2017",
+          "prediction": "2017",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "American politician Joe Heck ran unsuccessfully against Democrat Catherine Cortez Masto, a woman who previously served as the 32nd Attorney General of where?",
+          "ground_truth": "Nevada",
+          "prediction": "Nevada",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "Which state does the drug stores, of which the CEO is Warren Bryant, are located?",
+          "ground_truth": "Hawaii",
+          "prediction": "California",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "Which  American politician did Donahue replaced ",
+          "ground_truth": "Kelli Ward",
+          "prediction": "Daniel M. Donahue replaced Sue Donahue in the Arizona State Senate representing the fifth legislative district.",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "Which band was founded first, Hole, the rock band that Courtney Love was a frontwoman of, or The Wolfhounds?",
+          "ground_truth": "The Wolfhounds",
+          "prediction": "The Wolfhounds",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "How old is the female main protagonist of Catching Fire?",
+          "ground_truth": "16-year-old",
+          "prediction": "16-year-old",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "Chang Ucchin was born in korea during a time that ended with the conclusion of what? ",
+          "ground_truth": "World War II",
+          "prediction": "Korea under Japanese rule",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "Who is the director of the 2003 film which has scenes in it filmed at the Quality Cafe in Los Angeles?",
+          "ground_truth": "Todd Phillips",
+          "prediction": "Todd Phillips",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "New Faces of 1952 is a musical revue with songs and comedy skits, it helped jump start the career of which young performer, and American actress?",
+          "ground_truth": "Carol Lawrence",
+          "prediction": "New Faces of 1952 helped jump start the career of performers like Paul Lynde, Alice Ghostley, Eartha Kitt, Robert Clary, Carol Lawrence, Ronny Graham, Mel Brooks (as Melvin Brooks), and lyricist Sheldon Harnick. It also featured American actress Carol Lawrence.",
+          "metrics": {
+            "f1": 0.09756097560975609,
+            "p": 0.05128205128205128,
+            "r": 1.0,
+            "em": 0
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "Were Pavel Urysohn and Leonid Levin known for the same type of work?",
+          "ground_truth": "no",
+          "prediction": "no",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "Are both The New Pornographers and Kings of Leon American rock bands?",
+          "ground_truth": "no",
+          "prediction": "yes",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "750 7th Avenue and 101 Park Avenue, are located in which city?",
+          "ground_truth": "New York City",
+          "prediction": "New York City",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "Which actress played the part of fictitious character Kimberly Ann Hart, in the franchise built around a live action superhero television series taking much of its footage from the Japanese tokusatsu 'Super Sentai'?",
+          "ground_truth": "Amy Jo Johnson",
+          "prediction": "Amy Jo Johnson",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "Who was born first, Pablo Trapero or Aleksander Ford?",
+          "ground_truth": "Aleksander Ford",
+          "prediction": "Aleksander Ford",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "Are Jane and First for Women both women's magazines?",
+          "ground_truth": "yes",
+          "prediction": "yes",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "What profession does Nicholas Ray and Elia Kazan have in common?",
+          "ground_truth": "director",
+          "prediction": "film director",
+          "metrics": {
+            "f1": 0.6666666666666666,
+            "p": 0.5,
+            "r": 1.0,
+            "em": 0
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "Where is the company that purchased Aixam based in?",
+          "ground_truth": "Roseau, Minnesota, USA",
+          "prediction": "Kanata, Ontario",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "Which documentary is about Finnish rock groups, Adam Clayton Powell or The Saimaa Gesture?",
+          "ground_truth": "The Saimaa Gesture",
+          "prediction": "The Saimaa Gesture",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "Who was inducted into the Rock and Roll Hall of Fame, David Lee Roth or Cia Berg?",
+          "ground_truth": "David Lee Roth",
+          "prediction": "David Lee Roth",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "Zimbabwe's Guwe Secondary School has a sister school in what New York cunty?",
+          "ground_truth": "Nassau County",
+          "prediction": "Carle Place, New York",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "The Royal Commission into Drug Trafficking (1977–1979) or Woodward Royal Commission was a royal commission initiated by the New South Wales Government to investigate drug trafficking in New South Wales, Australia, especially links between the New South Wales Police and Mafia, The Honoured Society, is a Calabrian 'Ndrangheta criminal confederation, started in Melbourne and currently active in all of which country?  ",
+          "ground_truth": "Australia",
+          "prediction": "Australia",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "The 337th Flight Test Squadron (337 FLTS) was most recently part of the 46th Test Wing and based at McClellan Air Force Base, a former United States Air Force base located in the North Highlands area of Sacramento County, in which US state?",
+          "ground_truth": "California",
+          "prediction": "California",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "The axial turbojet Pirna 014 was designed by engineers from this German aircraft and aircraft engine manufacturer based in which city?",
+          "ground_truth": "Dessau",
+          "prediction": "Pirna 014 was designed by engineers from Junkers Flugzeug- und Motorenwerke AG based in Dessau, Germany.",
+          "metrics": {
+            "f1": 0.11764705882352941,
+            "p": 0.0625,
+            "r": 1.0,
+            "em": 0
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "Which faith is designated to the University of Providence, private university accredited by the NW association of Schools and Colleges and located in a third largest city in Montana after being passed by Missoula? ",
+          "ground_truth": "Roman Catholic",
+          "prediction": "Roman Catholic",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "Pauline Henry was known as the vocalist of a very popular cover song. Which album was this song from?",
+          "ground_truth": "The Joshua Tree",
+          "prediction": "The Chimes",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "Guitars for Wounded Warriors is an album that was recorded in the village in which New York county?",
+          "ground_truth": "Ulster County",
+          "prediction": "New Paltz (village), New York",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "What American country music singer-songwriter, born in May of 1942, sang a duet with her ex-husband the same year that he released the song \"The Battle?\"",
+          "ground_truth": "Tammy Wynette",
+          "prediction": "Bobby Lewis",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "Who was born first, Francis Nethersole or Elizabeth Stuart?",
+          "ground_truth": "Sir Francis Nethersole",
+          "prediction": "Elizabeth Stuart",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "What does the Hacker-Pschorr Brewery have to limit in order to comply with German regulations?",
+          "ground_truth": "ingredients in beer",
+          "prediction": "German Beer Purity Law",
+          "metrics": {
+            "f1": 0.28571428571428575,
+            "p": 0.25,
+            "r": 0.3333333333333333,
+            "em": 0
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "Don Barry Mason was the founder of the Psychedelic Shamanistic Institute (PSI), which other member that's Welsh, that died on 10 April 2016?",
+          "ground_truth": "Dennis Howard Marks",
+          "prediction": "Adam Clayton Powell Sr.",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "What male actor starred in The Messenger?",
+          "ground_truth": "Robert Sheehan",
+          "prediction": "The reference to \"The Messenger\" is not found in the provided context.",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "Are Gin and tonic and Paloma both cocktails based on tequila?",
+          "ground_truth": "no",
+          "prediction": "no",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "Who is older Glenn Hughes or Ross Lynch?",
+          "ground_truth": "Glenn Hughes",
+          "prediction": "Glenn Hughes",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "In what year was the creator of the current arrangement of the \"Simpson's Theme\" born?",
+          "ground_truth": "March 28, 1941",
+          "prediction": "1989",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "The Southern Railway runs from Vienna to Graz and the border with Slovenia at Spielfeld via the first mountain railway built in Europe to use what kind of track?",
+          "ground_truth": "standard gauge track",
+          "prediction": "standard gauge",
+          "metrics": {
+            "f1": 0.8,
+            "p": 1.0,
+            "r": 0.6666666666666666,
+            "em": 0
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "In what show did Cynthia Nixon receive the 2004 Primetime Emmy Award for Outstanding Supporting Actress in a Comedy Series and a Screen Actors Guild Award for her performance?",
+          "ground_truth": "Sex and the City",
+          "prediction": "Sex and the City",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "Lee Jun-fan played what character in \"The Green Hornet\" television series?",
+          "ground_truth": "Kato",
+          "prediction": "Lee Jun-fan played Kato in \"The Green Hornet\" television series.",
+          "metrics": {
+            "f1": 0.19999999999999998,
+            "p": 0.1111111111111111,
+            "r": 1.0,
+            "em": 0
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "The 1895/96 Football League season was the eighth in Football League history with Everton, their Goodison Park home, is a football stadium located in Walton, Liverpool, in which country?",
+          "ground_truth": "England",
+          "prediction": "England",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "A Head Full of Dreams Tour is the seventh tour by Coldplay, and which had it's first show at a stadium that is known as Estadio Unico and is owned by who?",
+          "ground_truth": "Province of Buenos Aires",
+          "prediction": "Estadio Ciudad de La Plata",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "Roger Avary (born August 23, 1965) is a Canadian film and television producer, screenwriter and director in the American mass media industry, he wrote the screenplay for Beowulf, a 2007 British-American 3D motion capture epic fantasy film, directed by who?",
+          "ground_truth": "Robert Zemeckis",
+          "prediction": "Robert Zemeckis",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "The American Pre-Code comedy film featuring an American actress, dancer, and singer, widely known for performing in films and RKO's musical films, was released in what year?",
+          "ground_truth": "1932",
+          "prediction": "1981",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "An edited version of \"Just the Two of Us\" reached number two on the \"Billboard\" Hot 100 behind a song written and composed by Donna Weiss and Jackie DeShannon which spend how many weeks at No. 1 on the \"Billboard\" hot 100?",
+          "ground_truth": "nine",
+          "prediction": "9 weeks",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "Which band has more members, Saint Motel or Curve?",
+          "ground_truth": "Saint Motel",
+          "prediction": "Curve (band)",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "\"Funnybot\" is the second episode of the fifteenth season of which American animated television series, created by Trey Parker and Matt Stone?  ",
+          "ground_truth": "South Park",
+          "prediction": "South Park",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "Which private research university is located in Chestnut Hill, Massachusetts Boston College or Stanford University? ",
+          "ground_truth": "Boston College",
+          "prediction": "Boston College",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "What American stage, film, and television actor  who also appeared in a large number of musicals, played Samson in the 1949 film \"Samson and Delilah\".",
+          "ground_truth": "Victor John Mature",
+          "prediction": "Victor Mature",
+          "metrics": {
+            "f1": 0.8,
+            "p": 1.0,
+            "r": 0.6666666666666666,
+            "em": 0
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "Iqaluit Airport and Canadian North are based out of what country?",
+          "ground_truth": "Canada",
+          "prediction": "Canada",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "In what political party was the man who officially opened he Royal Spa Centre in 1972?",
+          "ground_truth": "Conservative",
+          "prediction": "Federation Party",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "Which Oscar-nominated film was written by the screenwriter who wrote a 1991 romantic drama based upon a screenplay by Sooni Taraporevala?",
+          "ground_truth": "Salaam Bombay",
+          "prediction": "\"An Education\"",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "Are both Tim McIlrath and Spike Slawson American punk rock musicians?",
+          "ground_truth": "yes",
+          "prediction": "yes",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "The Golden Globe Award winner for best actor from \"Roseanne\" starred along what actress in Gigantic?",
+          "ground_truth": "Zooey Deschanel",
+          "prediction": "John Goodman starred alongside Zooey Deschanel in Gigantic.",
+          "metrics": {
+            "f1": 0.4,
+            "p": 0.25,
+            "r": 1.0,
+            "em": 0
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "The expert mentor to the celebrities that perform on \"Splash!\" won the 2009 FINA World Championionship in the individual event at what age? ",
+          "ground_truth": "15",
+          "prediction": "15",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "Still Da Baddest is the fourth studio album by American rapper Trina, following the poor chart performance, \"I Got a Thang for You\" featuring which American singer/songwriter, record producer, business woman, and television personality, and was born in Oakland, California?",
+          "ground_truth": "Keyshia Cole",
+          "prediction": "Keyshia Cole",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "What profession does Am Rong and Alexandre Rockwell have in common?",
+          "ground_truth": "filmmaker",
+          "prediction": "filmmaker",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "El Nuevo Cojo and Golf Magazine are both special interest publications but which one is owned by Time Inc?",
+          "ground_truth": "Golf Magazine",
+          "prediction": "Golf Magazine",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "Who funds the bowling team that includes the school bus driver for Springfield Elementary School?",
+          "ground_truth": "Mr. Burns",
+          "prediction": "The bowling team that includes the school bus driver for Springfield Elementary School is funded by Mr. Burns.",
+          "metrics": {
+            "f1": 0.2222222222222222,
+            "p": 0.125,
+            "r": 1.0,
+            "em": 0
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "What city are George Washington University Hospital and MedStar Washington Hospital Center located in?",
+          "ground_truth": "Washington, D.C.",
+          "prediction": "Washington D.C.",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "what is the connection between Peter O'Meara and Norman Dike?",
+          "ground_truth": "Band of Brothers",
+          "prediction": "No connection provided in context.",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "What author has contributed to such works as \"New Statesmen\", \"The Nation\", and \"The Atlantic\", among others, while also being being associated with Dysteleology?",
+          "ground_truth": "Christopher Hitchens",
+          "prediction": "Christopher Hitchens",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "Who developed the prototype pacemaker used by the 34th President of the USA?",
+          "ground_truth": "R Adams Cowley",
+          "prediction": "David Eisenhower",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "Which publishing company has published Bizarre and a sister publication devoted to the anomalous phenomena popularised by Charles Fort?",
+          "ground_truth": "Dennis Publishing",
+          "prediction": "Dennis Publishing",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "Who performed the lead single on the album Friends in Low Places, No Fences, that reached #1 on Billboard?",
+          "ground_truth": "Garth Brooks",
+          "prediction": "Garth Brooks",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "Hate to Feel is the tenth track on what Alice in Chains' album that peaked as number six on the Billboard 200?",
+          "ground_truth": "Dirt",
+          "prediction": "Dirt",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "The lead singer and guitarist in the Portland, Oregon rock band consisting of John Gourley, Zach Carothers, Kyle O'Quin, Jason Sechrist and Eric Howk, goes by what alias?",
+          "ground_truth": "The Fantastic The",
+          "prediction": "John Gourley also operates using the alias 'The Fantastic The' for visual art endeavors alongside his musical work.",
+          "metrics": {
+            "f1": 0.125,
+            "p": 0.06666666666666667,
+            "r": 1.0,
+            "em": 0
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "What year was the winner of the 2016 Marrakesh ePrix born?",
+          "ground_truth": "1988",
+          "prediction": "1985",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "South Korean actor Kim Yool-ho starred in what 2016 movie directed by Yeon Sang-ho Yeon Sang-ho and starring actors Gong Yoo, Jung Yu-mi, and Ma Dong-seok?",
+          "ground_truth": "Train to Busan",
+          "prediction": "Train to Busan",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "According to the 2006 census what is the population of the city in which James Iroha Uchechukwu was born ?",
+          "ground_truth": "722,664",
+          "prediction": "Enugu",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "What actor in the film D.C. Cab also had a role in the TV series Barney Miller?",
+          "ground_truth": "Max Gail",
+          "prediction": "Max Gail",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "Which industry do Richard Hawley and Chicago's Catherine belong to? ",
+          "ground_truth": "rock band",
+          "prediction": "music",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "Are Pam Veasey and Jon Jost both American?",
+          "ground_truth": "yes",
+          "prediction": "yes",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "Maurice Hines and his brother were famous for what?",
+          "ground_truth": "dancer Gregory Hines",
+          "prediction": "Maurice Hines and his brother were famous for being actors, dancers, and singers associated with Broadway performances and musical anthologies reflecting African-American history in American music.",
+          "metrics": {
+            "f1": 0.06896551724137931,
+            "p": 0.038461538461538464,
+            "r": 0.3333333333333333,
+            "em": 0
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "Are the New Orleans Outfall Canals the same length as the Augusta Canal?",
+          "ground_truth": "yes",
+          "prediction": "no",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "In which stadium do the teams owned by Myra Kraft's husband play?",
+          "ground_truth": "Gillette Stadium",
+          "prediction": "Gillette Stadium",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "What southern California based band covered Blue Öyster Cult's Godzilla?",
+          "ground_truth": "Fu Manchu",
+          "prediction": "Racer X",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "The Swedish-British entertainment studio executive and film executive producer, who was the Executive producer for a 2016 American action thriller film directed by Babak Najafi, currently serve?",
+          "ground_truth": "CEO of Lionsgate UK & Europe",
+          "prediction": "Zygi Kamasa",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "an Emmy Award winner and two-time Tony Award winner, was on the episode 15 of the third season of \"Chuck\". what is her name ?",
+          "ground_truth": "Swoosie Kurtz",
+          "prediction": "Patti Ann LuPone",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "What is the current name of the Atlanta Mansion built for the daughter of the 41st Mayor of Atlanta, Georgia?",
+          "ground_truth": "Lullwater Estate",
+          "prediction": "Lullwater Estate",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "Who invented the type of script used in autographs?",
+          "ground_truth": "the Sumerians",
+          "prediction": "Wikipedia Title: Autograph (Assyriology)",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "Approximately what percentage of the global population is made up of the ethnic group Princess Fragrant was produced to improve relations with?",
+          "ground_truth": "17%",
+          "prediction": "Han Chinese",
+          "metrics": {
+            "f1": 0.0,
+            "p": 0.0,
+            "r": 0.0,
+            "em": 0
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "The Boren-McCurdy proposals were partially brought about by which Oklahoma politician in 1992?",
+          "ground_truth": "David Lyle Boren",
+          "prediction": "David Boren",
+          "metrics": {
+            "f1": 0.8,
+            "p": 1.0,
+            "r": 0.6666666666666666,
+            "em": 0
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "The Thoen Stone is on display at a museum in what county?",
+          "ground_truth": "Lawrence County",
+          "prediction": "Lawrence County",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "hybrid"
+        },
+        {
+          "question": "Is Children's National Medical Center or MedStar Washington Hospital Center the largest private hospital in Washington, D.C.?",
+          "ground_truth": "MedStar Washington Hospital Center",
+          "prediction": "MedStar Washington Hospital Center",
+          "metrics": {
+            "f1": 1.0,
+            "p": 1.0,
+            "r": 1.0,
+            "em": 1
+          },
+          "mode": "hybrid"
+        }
+      ]
+    }
+  }
+}

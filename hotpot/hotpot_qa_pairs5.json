@@ -1,0 +1,122 @@
+[
+  {
+    "id": 0,
+    "question": "Which magazine was started first Arthur's Magazine or First for Women?",
+    "answer": "Arthur's Magazine",
+    "type": "comparison",
+    "level": "medium",
+    "supporting_facts": [
+      [
+        "Arthur's Magazine",
+        0
+      ],
+      [
+        "First for Women",
+        0
+      ]
+    ],
+    "gold_sentences": [
+      "Arthur's Magazine (1844–1846) was an American literary periodical published in Philadelphia in the 19th century.",
+      "First for Women is a woman's magazine published by Bauer Media Group in the USA."
+    ]
+  },
+  {
+    "id": 1,
+    "question": "The Oberoi family is part of a hotel company that has a head office in what city?",
+    "answer": "Delhi",
+    "type": "bridge",
+    "level": "medium",
+    "supporting_facts": [
+      [
+        "Oberoi family",
+        0
+      ],
+      [
+        "The Oberoi Group",
+        0
+      ]
+    ],
+    "gold_sentences": [
+      "The Oberoi family is an Indian family that is famous for its involvement in hotels, namely through The Oberoi Group.",
+      "The Oberoi Group is a hotel company with its head office in Delhi."
+    ]
+  },
+  {
+    "id": 2,
+    "question": "Musician and satirist Allie Goertz wrote a song about the \"The Simpsons\" character Milhouse, who Matt Groening named after who?",
+    "answer": "President Richard Nixon",
+    "type": "bridge",
+    "level": "hard",
+    "supporting_facts": [
+      [
+        "Allie Goertz",
+        0
+      ],
+      [
+        "Allie Goertz",
+        1
+      ],
+      [
+        "Allie Goertz",
+        2
+      ],
+      [
+        "Milhouse Van Houten",
+        0
+      ]
+    ],
+    "gold_sentences": [
+      "Allison Beth \"Allie\" Goertz (born March 2, 1991) is an American musician.",
+      "Goertz is known for her satirical songs based on various pop culture topics.",
+      "Her videos are posted on YouTube under the name of Cossbysweater.",
+      "Milhouse Mussolini van Houten is a fictional character featured in the animated television series \"The Simpsons\", voiced by Pamela Hayden, and created by Matt Groening who named the character after President Richard Nixon's middle name."
+    ]
+  },
+  {
+    "id": 3,
+    "question": " What nationality was James Henry Miller's wife?",
+    "answer": "American",
+    "type": "bridge",
+    "level": "medium",
+    "supporting_facts": [
+      [
+        "Peggy Seeger",
+        0
+      ],
+      [
+        "Peggy Seeger",
+        1
+      ],
+      [
+        "Ewan MacColl",
+        0
+      ]
+    ],
+    "gold_sentences": [
+      "Margaret \"Peggy\" Seeger (born June 17, 1935) is an American folksinger.",
+      "She is also well known in Britain, where she has lived for more than 30 years, and was married to the singer and songwriter Ewan MacColl until his death in 1989.",
+      "James Henry Miller (25 January 1915 – 22 October 1989), better known by his stage name Ewan MacColl, was an English folk singer, songwriter, communist, labour activist, actor, poet, playwright and record producer."
+    ]
+  },
+  {
+    "id": 4,
+    "question": "Cadmium Chloride is slightly soluble in this chemical, it is also called what?",
+    "answer": "alcohol",
+    "type": "bridge",
+    "level": "medium",
+    "supporting_facts": [
+      [
+        "Cadmium chloride",
+        1
+      ],
+      [
+        "Ethanol",
+        0
+      ]
+    ],
+    "gold_sentences": [
+      "It is a hygroscopic solid that is highly soluble in water and slightly soluble in alcohol.",
+      "Ethanol, also called alcohol, ethyl alcohol, and drinking alcohol, is a compound and simple alcohol with the chemical formula C2H5OH ."
+    ]
+  }
+]

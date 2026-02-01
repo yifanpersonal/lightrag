@@ -1,0 +1,262 @@
+[
+  {
+    "id": 0,
+    "question": "Which magazine was started first Arthur's Magazine or First for Women?",
+    "answer": "Arthur's Magazine",
+    "type": "comparison",
+    "level": "medium",
+    "supporting_facts": [
+      [
+        "Arthur's Magazine",
+        0
+      ],
+      [
+        "First for Women",
+        0
+      ]
+    ],
+    "gold_sentences": [
+      "Arthur's Magazine (1844–1846) was an American literary periodical published in Philadelphia in the 19th century.",
+      "First for Women is a woman's magazine published by Bauer Media Group in the USA."
+    ]
+  },
+  {
+    "id": 1,
+    "question": "The Oberoi family is part of a hotel company that has a head office in what city?",
+    "answer": "Delhi",
+    "type": "bridge",
+    "level": "medium",
+    "supporting_facts": [
+      [
+        "Oberoi family",
+        0
+      ],
+      [
+        "The Oberoi Group",
+        0
+      ]
+    ],
+    "gold_sentences": [
+      "The Oberoi family is an Indian family that is famous for its involvement in hotels, namely through The Oberoi Group.",
+      "The Oberoi Group is a hotel company with its head office in Delhi."
+    ]
+  },
+  {
+    "id": 2,
+    "question": "Musician and satirist Allie Goertz wrote a song about the \"The Simpsons\" character Milhouse, who Matt Groening named after who?",
+    "answer": "President Richard Nixon",
+    "type": "bridge",
+    "level": "hard",
+    "supporting_facts": [
+      [
+        "Allie Goertz",
+        0
+      ],
+      [
+        "Allie Goertz",
+        1
+      ],
+      [
+        "Allie Goertz",
+        2
+      ],
+      [
+        "Milhouse Van Houten",
+        0
+      ]
+    ],
+    "gold_sentences": [
+      "Allison Beth \"Allie\" Goertz (born March 2, 1991) is an American musician.",
+      "Goertz is known for her satirical songs based on various pop culture topics.",
+      "Her videos are posted on YouTube under the name of Cossbysweater.",
+      "Milhouse Mussolini van Houten is a fictional character featured in the animated television series \"The Simpsons\", voiced by Pamela Hayden, and created by Matt Groening who named the character after President Richard Nixon's middle name."
+    ]
+  },
+  {
+    "id": 3,
+    "question": " What nationality was James Henry Miller's wife?",
+    "answer": "American",
+    "type": "bridge",
+    "level": "medium",
+    "supporting_facts": [
+      [
+        "Peggy Seeger",
+        0
+      ],
+      [
+        "Peggy Seeger",
+        1
+      ],
+      [
+        "Ewan MacColl",
+        0
+      ]
+    ],
+    "gold_sentences": [
+      "Margaret \"Peggy\" Seeger (born June 17, 1935) is an American folksinger.",
+      "She is also well known in Britain, where she has lived for more than 30 years, and was married to the singer and songwriter Ewan MacColl until his death in 1989.",
+      "James Henry Miller (25 January 1915 – 22 October 1989), better known by his stage name Ewan MacColl, was an English folk singer, songwriter, communist, labour activist, actor, poet, playwright and record producer."
+    ]
+  },
+  {
+    "id": 4,
+    "question": "Cadmium Chloride is slightly soluble in this chemical, it is also called what?",
+    "answer": "alcohol",
+    "type": "bridge",
+    "level": "medium",
+    "supporting_facts": [
+      [
+        "Cadmium chloride",
+        1
+      ],
+      [
+        "Ethanol",
+        0
+      ]
+    ],
+    "gold_sentences": [
+      "It is a hygroscopic solid that is highly soluble in water and slightly soluble in alcohol.",
+      "Ethanol, also called alcohol, ethyl alcohol, and drinking alcohol, is a compound and simple alcohol with the chemical formula C2H5OH ."
+    ]
+  },
+  {
+    "id": 5,
+    "question": "Which tennis player won more Grand Slam titles, Henri Leconte or Jonathan Stark?",
+    "answer": "Jonathan Stark",
+    "type": "comparison",
+    "level": "medium",
+    "supporting_facts": [
+      [
+        "Jonathan Stark (tennis)",
+        0
+      ],
+      [
+        "Jonathan Stark (tennis)",
+        1
+      ],
+      [
+        "Henri Leconte",
+        1
+      ]
+    ],
+    "gold_sentences": [
+      "Jonathan Stark (born April 3, 1971) is a former professional tennis player from the United States.",
+      "During his career he won two Grand Slam doubles titles (the 1994 French Open Men's Doubles and the 1995 Wimbledon Championships Mixed Doubles).",
+      "He reached the men's singles final at the French Open in 1988, won the French Open men's doubles title in 1984, and helped France win the Davis Cup in 1991."
+    ]
+  },
+  {
+    "id": 6,
+    "question": "Which genus of moth in the world's seventh-largest country contains only one species?",
+    "answer": "Crambidae",
+    "type": "bridge",
+    "level": "hard",
+    "supporting_facts": [
+      [
+        "Indogrammodes",
+        0
+      ],
+      [
+        "Indogrammodes",
+        1
+      ],
+      [
+        "India",
+        0
+      ],
+      [
+        "India",
+        1
+      ]
+    ],
+    "gold_sentences": [
+      "Indogrammodes is a genus of moths of the Crambidae family.",
+      "It contains only one species, Indogrammodes pectinicornalis, which is found in India.",
+      "India, officially the Republic of India (\"Bhārat Gaṇarājya\"), is a country in South Asia.",
+      "It is the seventh-largest country by area, the second-most populous country (with over 1.2 billion people), and the most populous democracy in the world."
+    ]
+  },
+  {
+    "id": 7,
+    "question": "Who was once considered the best kick boxer in the world, however he has been involved in a number of controversies relating to his \"unsportsmanlike conducts\" in the sport and crimes of violence outside of the ring.",
+    "answer": "Badr Hari",
+    "type": "bridge",
+    "level": "easy",
+    "supporting_facts": [
+      [
+        "Global Fighting Championship",
+        1
+      ],
+      [
+        "Global Fighting Championship",
+        2
+      ],
+      [
+        "Badr Hari",
+        0
+      ],
+      [
+        "Badr Hari",
+        2
+      ]
+    ],
+    "gold_sentences": [
+      "Fighters from around world on the roster include Badr Hari, Peter Aerts, Peter Graham, Dewey Cooper, Zabit Samedov.",
+      "It was considered as one of the biggest kickboxing and MMA promotion in Middle East.",
+      "Badr Hari (Arabic: بدر هاري‎ ‎ ; born 8 December 1984) is a Moroccan-Dutch super heavyweight kickboxer from Amsterdam, fighting out of Mike's Gym in Oostzaan.",
+      "Hari has been a prominent figure in the world of kickboxing and was once considered the best kickboxer in the world, however he has been involved in a number of controversies relating to his \"unsportsmanlike conducts\" in the sport and crimes of violence outside of the ring."
+    ]
+  },
+  {
+    "id": 8,
+    "question": "The Dutch-Belgian television series that \"House of Anubis\" was based on first aired in what year?",
+    "answer": "2006",
+    "type": "bridge",
+    "level": "medium",
+    "supporting_facts": [
+      [
+        "House of Anubis",
+        0
+      ],
+      [
+        "Het Huis Anubis",
+        1
+      ]
+    ],
+    "gold_sentences": [
+      "House of Anubis is a mystery television series developed for Nickelodeon based on the Dutch-Belgian television series \"Het Huis Anubis\".",
+      "It first aired in September 2006 and the last episode was broadcast on December 4, 2009."
+    ]
+  },
+  {
+    "id": 9,
+    "question": "What is the length of the track where the 2013 Liqui Moly Bathurst 12 Hour was staged?",
+    "answer": "6.213 km long",
+    "type": "bridge",
+    "level": "hard",
+    "supporting_facts": [
+      [
+        "2013 Liqui Moly Bathurst 12 Hour",
+        0
+      ],
+      [
+        "2013 Liqui Moly Bathurst 12 Hour",
+        1
+      ],
+      [
+        "Mount Panorama Circuit",
+        0
+      ],
+      [
+        "Mount Panorama Circuit",
+        2
+      ]
+    ],
+    "gold_sentences": [
+      "The 2013 Liqui Moly Bathurst 12 Hour was an endurance race for a variety of GT and touring car classes, including: GT3 cars, GT4 cars, Group 3E Series Production Cars and Dubai 24 Hour cars.",
+      "The event, which was staged at the Mount Panorama Circuit, near Bathurst, in New South Wales, Australia on 10 February 2013, was the eleventh running of the Bathurst 12 Hour.",
+      "Mount Panorama Circuit is a motor racing track located in Bathurst, New South Wales, Australia.",
+      "The 6.213 km long track is technically a street circuit, and is a public road, with normal speed restrictions, when no racing events are being run, and there are many residences which can only be accessed from the circuit."
+    ]
+  }
+]
